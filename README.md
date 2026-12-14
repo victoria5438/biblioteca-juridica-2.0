@@ -1,6 +1,8 @@
-# Biblioteca Jurídica Marketplace
+# Biblioteca Jurídica 2.0 — Roteiros Comerciais
 
-**Versão atual: 10.0**
+**Versão de desenvolvimento: 2.0.0 (não homologada)**
+
+Esta biblioteca é uma linha independente, derivada da Biblioteca Jurídica original (10.0.1). A finalidade é produzir roteiros comerciais específicos por tese jurídica, de aplicação cotidiana, com personalização pontual por escritório e sem dependência de automações ou CRM. As skills e referências herdadas ainda estão em revisão; a documentação histórica abaixo descreve a base original, não uma entrega já homologada da versão 2.0.
 
 Marketplace de plugins e skills jurídicas para o Claude.
 
@@ -432,7 +434,7 @@ Quando uma referência compartilhada for alterada, atualize também as cópias l
 ## Estrutura geral
 
 ```text
-biblioteca-juridica-marketplace/
+biblioteca-juridica-2.0/
 ├── .claude-plugin/
 │   └── marketplace.json
 ├── plugins/
