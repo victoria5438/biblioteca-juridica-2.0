@@ -6,6 +6,11 @@ argument-hint: [mapeamento de persona, recorte do serviço, resumo da triagem, c
 
 # Roteiro de Consulta Jurídica
 
+## Diretriz de entrega 2.0
+
+Aplique a seção 0 dos cores. O formato final 2.0 prevalece sobre instruções de exposição de bastidores. Preserve o raciocínio, a especificidade da tese e a segurança; personalização do escritório é pontual. Não exija caso individual, política inexistente ou automação para produzir o roteiro-base. Leia as referências centrais; se inacessíveis, use `references/core-cognitivo.md` e `references/core-escrita-oralidade.md` locais, equivalentes às centrais.
+
+
 ## Objetivo
 
 Produzir um roteiro falado integral, fluido, profundo e reutilizável para condução de consulta jurídica e, quando aplicável, fechamento de contratação.
@@ -1051,7 +1056,7 @@ Quando surgir resistência:
 4. confirme;
 5. retome.
 
-Inclua apenas objeções pertinentes ao:
+Inclua somente objeções indispensáveis à condução imediata, pertinentes ao:
 
 - nicho;
 - recorte;
@@ -1114,9 +1119,7 @@ Pergunte qual ponto ainda precisa ser avaliado.
 
 Não responda a objeção presumida.
 
-Use somente o procedimento autorizado pelo escritório.
-
-Combine um próximo passo concreto quando isso fizer parte do fluxo.
+Respeite o procedimento informado. Na ausência, recomende combinar próximo passo ou data de retorno sem criar compromisso não confirmado.
 
 #### Se houver recusa
 
@@ -1158,7 +1161,7 @@ A pessoa deve terminar sabendo:
 
 ## Objeções e continuidades
 
-Para cada objeção relevante, escreva a continuação completa.
+Para as objeções frequentes e decisivas durante a consulta, escreva a continuação completa. Reserve o banco amplo e a fundamentação para o playbook.
 
 Use esta progressão:
 
@@ -1217,87 +1220,27 @@ Não invente:
 
 ---
 
-## Formato da entrega
+## Formato da entrega — roteiro falado para consulta e fechamento
 
-Entregue nesta ordem:
+Instrumento de condução ao vivo. O profissional deve localizar rapidamente a fala seguinte. Não reproduza playbook, leitura estratégica ou ficha de adaptação.
 
-# 1. PREMISSAS E RECORTE
+### Quando utilizar
 
-Bloco curto contendo:
+Declare brevemente serviço, recorte e consulta com lead triado. Aproveite resumo da triagem se disponível. Não presuma análise documental anterior ou fatos individuais. Em roteiro reutilizável, indique como confirmar contexto quando ele não chegou.
 
-- nicho;
-- serviço;
-- recorte;
-- público;
-- ponto de partida;
-- ponto de encerramento;
-- canal;
-- condutor;
-- informações herdadas da triagem;
-- documentos já disponíveis;
-- objetivo final;
-- modelo de honorários, quando aplicável;
-- pontos que exigem validação.
+### Roteiro principal
 
-Não produza mapa psicológico.
+Priorize falas prontas, perguntas, pausas e transições. Preserve abertura, escuta e confirmação, aprofundamento dos fatos que alteram a análise, devolutiva jurídica, explicação específica do serviço e valor, honorários reais ou campos pontuais, dúvidas e decisão. Agrupe etapas relacionadas em poucos blocos de navegação. Não substitua explicações essenciais por instruções abstratas.
 
-Não repita o mapeamento.
+Diferencie fala após análise suficiente e fala condicionada a documentos ainda não analisados. Use linguagem natural e critérios de encaminhamento juridicamente seguros. Não prometa resultado nem force proposta sem elementos suficientes.
 
-# 2. ROTEIRO INTEGRAL
+### Bifurcações e objeções indispensáveis
 
-Esta deve ser a maior parte da saída.
+Coloque variação junto à fala correspondente quando facilitar o uso; separe apenas bifurcações maiores. Escreva pergunta e resposta utilizável para cenários que alterem análise, serviço, condução ou decisão. Para objeções frequentes e decisivas, inclua resposta breve completa necessária durante a reunião. O banco amplo e fundamentos pertencem ao playbook; não replique integralmente nem faça roteiro depender dele para condução básica.
 
-Use títulos discretos.
+### Aceite, hesitação, recusa e próximos passos
 
-Dentro deles, priorize:
-
-- falas;
-- perguntas;
-- explicações;
-- transições;
-- pausas;
-- checagens;
-- continuidade.
-
-Não exponha a arquitetura do playbook.
-
-# 3. BIFURCAÇÕES ESSENCIAIS
-
-Inclua somente os ramos que alterem substancialmente:
-
-- investigação;
-- enquadramento;
-- explicação;
-- documentos;
-- caminho;
-- risco;
-- serviço;
-- proposta;
-- próximo passo.
-
-Escreva as falas completas.
-
-# 4. OBJEÇÕES DE CONTRATAÇÃO
-
-Inclua somente as objeções relevantes.
-
-Escreva:
-
-- pergunta de investigação;
-- pausa;
-- resposta;
-- confirmação;
-- retomada.
-
-# 5. ACEITE, HESITAÇÃO, RECUSA E PRÓXIMOS PASSOS
-
-Escreva as continuidades completas.
-
-# 6. PONTOS DE ADAPTAÇÃO
-
-Lista curta com dados exatos e condições reais que precisam ser preenchidos ou validados.
-
-Não inclua checklist operacional extenso.
+Continuidades prontas com ação concreta. Sem procedimento de hesitação, recomende combinar retorno sem inventar compromisso. Na formalização, respeite contrato, procuração, assinatura, documentos e pagamento conforme dados reais. Indique campos indispensáveis e validações jurídicas específicas apenas quando necessários; não acrescente checklist extenso.
 
 ---
 

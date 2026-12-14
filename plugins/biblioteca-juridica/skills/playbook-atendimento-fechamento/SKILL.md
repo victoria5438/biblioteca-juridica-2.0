@@ -6,6 +6,11 @@ argument-hint: [mapeamento de persona, recorte do serviço, informações herdad
 
 # Playbook de Atendimento e Fechamento Jurídico
 
+## Diretriz de entrega 2.0
+
+Aplique a seção 0 dos cores. O formato final 2.0 prevalece sobre instruções de exposição de bastidores. Preserve o raciocínio, a especificidade da tese e a segurança; personalização do escritório é pontual. Não exija caso individual, política inexistente ou automação para produzir o roteiro-base. Leia as referências centrais; se inacessíveis, use `references/core-cognitivo.md` e `references/core-escrita-oralidade.md` locais, equivalentes às centrais.
+
+
 ## Objetivo
 
 Produzir um playbook operacional interno, profundo e reutilizável para condução de consulta, atendimento e fechamento jurídico.
@@ -766,8 +771,7 @@ Prefira confirmar e organizar a continuidade.
 
 - identifique o motivo real;
 - responda apenas ao ponto existente;
-- utilize somente o passo autorizado pelo escritório;
-- combine um próximo passo concreto quando isso fizer parte do procedimento.
+- respeite procedimento informado; na ausência, recomende combinar próximo passo ou data de retorno sem inventar compromisso;
 
 Não crie sequência prolongada de follow-up.
 
@@ -839,54 +843,27 @@ Não faça pesquisa extensa de legislação ou jurisprudência por padrão, salv
 
 ---
 
-## Formato da entrega
+## Formato da entrega — playbook de atendimento, fechamento, negociação e objeções
 
-Entregue nesta ordem:
+Material educacional dos protocolos de Consulta e Fechamento e Negociação e Objeções. Preserve profundidade, explicações, critérios de decisão e exemplos de fala úteis. Não transforme em segunda transcrição integral do roteiro de consulta.
 
-# 1. ESCOPO, PONTO DE PARTIDA E PREMISSAS
+### 1. Como utilizar e visão geral
 
-Bloco breve contendo:
+Declare brevemente serviço, recorte e ponto de partida; mapa simples da consulta, sem refazer triagem ou agendamento. Playbook é referência de preparação, treinamento e aprofundamento; roteiro é ferramenta de condução ao vivo.
 
-- nicho;
-- serviço;
-- recorte;
-- público;
-- ponto de partida;
-- ponto de encerramento;
-- canal;
-- condutor;
-- informações herdadas da triagem;
-- documentos já disponíveis, quando houver;
-- honorários e condições informados;
-- pendências que impedem uso imediato.
+### 2. Condução da consulta e fechamento
 
-Não repita o Mapeamento de Persona.
+Desenvolva etapas pertinentes da arquitetura acima, agrupando temas relacionados. Use subtítulos com função real. Preserve motivos das perguntas quando úteis ao aprendizado, leitura das respostas, explicação jurídica substantiva, cenários, limites, documentos, construção de valor, honorários e decisão. Evite repetir regra, pergunta ou fala. Não reescreva roteiro integral.
 
-# 2. VISÃO GERAL DA CONSULTA E DO FECHAMENTO
+### 3. Negociação e banco de objeções
 
-Mapa resumido das etapas, sem triagem ou agendamento.
+Diferencie dúvida legítima, objeção declarada e condição de contratação. Para resistências próprias da tese, explique o que investigar, motivo provável como hipótese, pergunta diagnóstica, resposta substantiva pronta, retomada e critério de continuidade. Inclua negociação de honorários dentro das condições autorizadas, sem inventar descontos, parcelamentos ou concessões. Sem margem informada, ensine a explicar valor, investigar obstáculo e encaminhar condição não autorizada ao responsável. Não pressione, não use urgência artificial e respeite decisão.
 
-# 3. PLAYBOOK OPERACIONAL PRINCIPAL
+### 4. Decisão, formalização e consulta rápida
 
-Desenvolva as etapas aplicáveis conforme a estrutura obrigatória.
+Trate aceite, hesitação, recusa e ausência de proposta responsável. Sem procedimento interno, recomende combinar próximo passo ou retorno e registrar. Use condições comerciais reais, sem inventar fluxo institucional. Inclua checklist breve de preparação, condução e encerramento e apenas dados ou validações indispensáveis.
 
-Use os subtítulos internos apenas quando forem úteis.
-
-# 4. BANCO DE OBJEÇÕES
-
-Inclua somente as objeções relevantes para o recorte e a decisão de contratação.
-
-# 5. FECHAMENTO E PRÓXIMOS PASSOS
-
-Aceite, hesitação, recusa e ausência de proposta responsável.
-
-# 6. PONTOS DE ADAPTAÇÃO
-
-Lista curta com condições jurídicas, comerciais ou operacionais que precisam ser preenchidas ou confirmadas.
-
-# 7. CHECKLIST INTERNO
-
-Lista curta para consulta durante o atendimento.
+Não crie material separado para Negociação e Objeções, especificação de automação, política de CRM ou manual de implementação. Preserve função educacional sem excesso de bastidores ou redundância.
 
 ---
 
@@ -953,7 +930,7 @@ Antes de finalizar, verifique silenciosamente:
 - a proposta aparece somente depois de compreensão suficiente?
 - os honorários foram apresentados conforme dados reais?
 - o aceite leva ao fluxo real de formalização?
-- a hesitação utiliza somente o procedimento autorizado?
+- a hesitação respeita procedimento informado ou recomendação simples, sem compromisso inventado?
 - a recusa é respeitada?
 - a ausência de viabilidade não foi mascarada por fechamento artificial?
 

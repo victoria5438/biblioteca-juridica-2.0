@@ -6,6 +6,11 @@ argument-hint: Informe o nicho jurídico, o handoff de /agendamento, o tipo de a
 
 # Confirmação de Agendamento
 
+## Diretriz de entrega 2.0
+
+Aplique a seção 0 dos cores. O formato final 2.0 prevalece sobre instruções de exposição de bastidores. Preserve o raciocínio, a especificidade da tese e a segurança; personalização do escritório é pontual. Não exija caso individual, política inexistente ou automação para produzir o roteiro-base. Leia as referências centrais; se inacessíveis, use `references/core-cognitivo.md` e `references/core-escrita-oralidade.md` locais, equivalentes às centrais.
+
+
 ## Função desta skill
 
 Criar um roteiro de confirmação para um atendimento que já foi efetivamente agendado.
@@ -280,67 +285,11 @@ Não repita toda a mensagem de `/agendamento`.
 
 ---
 
-# Cadência e momentos de contato
+# Cadência e reação a respostas
 
-Não invente cadência.
+Respeite os momentos informados. Sem política definida, recomende confirmar o combinado logo após marcar (se ainda não enviado), pedir confirmação na véspera quando houver antecedência e lembrar próximo do horário apenas se útil. Em agendamento no mesmo dia, evite repetição. São recomendações adaptáveis, não políticas vigentes. Não invente tolerância, penalidade, janela obrigatória ou cancelamento por silêncio.
 
-Use somente:
-
-- momentos definidos pelo usuário;
-- política real do escritório;
-- configuração real da agenda, CRM ou automação;
-- placeholders operacionais claros.
-
-Quando o momento não estiver definido, use:
-
-- `[MOMENTO DA CONFIRMAÇÃO]`;
-- `[MOMENTO DO LEMBRETE]`;
-- `[MOMENTO DO CONTATO FINAL]`;
-- `[LIMITE PARA REMARCAÇÃO]`.
-
-Não determine por conta própria:
-
-- quantidade de lembretes;
-- intervalo;
-- horário de disparo;
-- prazo de resposta;
-- tolerância de atraso;
-- cancelamento automático;
-- encerramento por silêncio.
-
-A skill cria a arquitetura das mensagens.
-
-O escritório define a política operacional.
-
-Não anuncie ao lead que novas mensagens virão.
-
-Evite:
-
-- “Amanhã vamos te lembrar novamente.”
-- “Você receberá outro lembrete.”
-- “Mais perto do horário enviaremos nova mensagem.”
-
----
-
-# Regra de reação a respostas
-
-Qualquer resposta do lead deve pausar o próximo disparo automático até que a resposta seja classificada e o estado atualizado.
-
-A resposta pode:
-
-- confirmar presença;
-- abrir dúvida operacional;
-- pedir remarcação;
-- pedir cancelamento;
-- revelar problema de acesso;
-- revelar dificuldade com pagamento;
-- revelar dificuldade com documento obrigatório;
-- trazer informação jurídica nova;
-- exigir intervenção humana.
-
-Não continue enviando mensagens incompatíveis com o novo estado.
-
-Silêncio não é confirmação.
+Qualquer resposta interrompe os lembretes até tratamento. Confirmação, dúvida, remarcação, cancelamento, acesso, pagamento ou informação nova exigem resposta adequada. Silêncio não confirma presença. Não anuncie contatos futuros.
 
 ---
 
@@ -427,141 +376,27 @@ A camada condicional não deve aparecer apenas porque “seria bom chegar prepar
 
 ---
 
-# Estrutura obrigatória da saída
+# Formato da entrega — confirmação de agendamento
 
-A entrega deve conter os blocos abaixo.
+Entregue roteiro humano, sem ficha de configuração, leitura estratégica, cenário fictício obrigatório ou lógica técnica de disparos.
 
-## 1. Leitura operacional do agendamento
+## Quando utilizar
 
-Apresente para a equipe:
+Atendimento efetivamente marcado. Antes de enviar, confira data, horário, modalidade e acesso; campos exatos podem constar no roteiro-base, nunca vazios na mensagem real.
 
-- tipo de atendimento;
-- data e horário;
-- fuso, quando necessário;
-- modalidade e acesso;
-- responsável;
-- duração;
-- eixo geral da conversa;
-- status de pagamento, quando houver;
-- política documental aplicada: situação 1, 2 ou 3;
-- políticas de remarcação, cancelamento e atraso;
-- possíveis barreiras práticas de comparecimento;
-- dados ausentes que impedem a confirmação;
-- status atual.
+## Mensagens prontas por momento
 
-Não escreva esse bloco como mensagem ao lead.
+1. Confirmação do combinado, se ainda não enviada.
+2. Pedido de confirmação de presença no momento informado ou recomendado.
+3. Lembrete próximo do atendimento se houver utilidade prática (horário, acesso ou preparo real).
 
-## 2. Estratégia de confirmação
+Indique quando enviar e escreva cada mensagem. Priorize data, hora, acesso e pedido simples de resposta. Reforce o valor da conversa em uma frase específica da tese, sem reabrir a venda. Documentos somente conforme regra expressa ou pergunta do lead; pagamento somente conforme condição real. Evite mensagens duplicadas.
 
-Explique brevemente:
+## Respostas às situações relevantes
 
-- qual informação aparece primeiro;
-- qual frase de valor será usada;
-- qual microcompromisso será solicitado;
-- quais barreiras práticas precisam ser reduzidas;
-- se existe alguma orientação condicional real;
-- quais respostas exigem handoff.
+Selecione as bifurcações abaixo que realmente alteram a condução e escreva falas prontas para confirmação, dúvidas, remarcação, cancelamento e dificuldades.
 
-Não transforme em aula extensa.
-
-## 3. Mensagem principal pronta
-
-Crie a mensagem completa para o canal informado.
-
-Ela deve:
-
-- priorizar data e horário;
-- informar acesso;
-- reforçar o valor em uma frase;
-- solicitar confirmação simples;
-- usar política documental corretamente;
-- ter parágrafos curtos;
-- soar humana;
-- não reabrir a venda.
-
-Use placeholders apenas para dados ausentes, como:
-
-- `[NOME]`;
-- `[DATA]`;
-- `[HORÁRIO]`;
-- `[FUSO HORÁRIO]`;
-- `[MODALIDADE]`;
-- `[PROFISSIONAL]`;
-- `[DURAÇÃO]`;
-- `[LINK]`;
-- `[TELEFONE]`;
-- `[ENDEREÇO]`;
-- `[VALOR]`;
-- `[FORMA DE PAGAMENTO]`;
-- `[DOCUMENTO ÚTIL]`;
-- `[DOCUMENTO OBRIGATÓRIO]`.
-
-Não invente esses dados.
-
-## 4. Exemplo demonstrativo totalmente preenchido
-
-Crie pelo menos um cenário fictício sem placeholders operacionais.
-
-O exemplo deve:
-
-- usar nome fictício;
-- usar data, horário e modalidade fictícios;
-- ter profissional fictício;
-- demonstrar a política documental escolhida;
-- reforçar o objetivo da conversa em uma frase;
-- solicitar confirmação;
-- ser explicitamente identificado como exemplo.
-
-Use:
-
-> Cenário demonstrativo: exemplo fictício criado para mostrar a estrutura da confirmação.
-
-Não apresente como agendamento real.
-
-## 5. Mensagens por momento configurado
-
-Crie apenas mensagens para os momentos que existirem na operação.
-
-### A. Confirmação após o agendamento
-
-Use quando a confirmação imediata ainda não tiver sido enviada.
-
-Se `/agendamento` já enviou a confirmação imediata e o próximo contato estiver próximo, não repita a mesma mensagem sem necessidade.
-
-### B. Lembrete de acesso e preparo
-
-Use somente se houver algo útil a transmitir.
-
-Priorize:
-
-- data e horário;
-- link, endereço ou telefone;
-- orientação técnica de acesso;
-- pagamento real, quando necessário;
-- documento apenas nas situações 2 ou 3.
-
-Na situação 1, não crie lembrete documental.
-
-### C. Confirmação de presença
-
-Use no momento configurado.
-
-Peça resposta simples.
-
-### D. Contato próximo ao atendimento
-
-Use somente se fizer parte da operação.
-
-Seja breve.
-
-Priorize:
-
-- horário;
-- acesso;
-- localização;
-- eventual instrução operacional imediata.
-
-Não repita a explicação jurídica nem crie novas tarefas.
+---
 
 ## 6. Bifurcações essenciais
 
@@ -664,14 +499,14 @@ Não improvise diagnóstico.
 ### J. Lead não responde
 
 - mantenha `SEM RESPOSTA`;
-- siga somente a cadência real configurada;
+- siga os momentos informados ou recomendados de forma adaptável;
 - não trate silêncio como confirmação;
 - não crie disparos adicionais;
 - não cancele automaticamente sem política expressa.
 
 ### K. Lead traz informação nova, urgente ou contraditória
 
-- pause automação;
+- interrompa os lembretes;
 - registre a informação;
 - encaminhe para humano ou profissional;
 - não requalifique por conta própria;
@@ -764,7 +599,7 @@ Use quando houver:
 
 ## 6. `ATENDIMENTO INICIADO`
 
-Encerrar a automação de confirmação.
+Encerrar os lembretes.
 
 Não enviar lembretes durante ou depois do atendimento.
 
@@ -776,31 +611,11 @@ A falta de documento nas situações 1 e 2 nunca altera o estado de confirmaçã
 
 ---
 
-# Handoff obrigatório
+# Registro e próximo passo
 
-Ao final, apresente um resumo operacional com:
+Registre no controle disponível: lead, data/horário, modalidade/acesso, resposta, pendência relevante e próxima ação. Pagamento ou documento obrigatório somente se aplicável. Não transforme documento útil em pendência.
 
-- identificação do lead;
-- tipo de atendimento;
-- data;
-- horário;
-- fuso, quando aplicável;
-- modalidade;
-- acesso;
-- profissional;
-- status de confirmação;
-- status de pagamento, quando aplicável;
-- política documental aplicada: situação 1, 2 ou 3;
-- documento obrigatório recebido: somente na situação 3;
-- dúvidas pendentes;
-- mensagens enviadas;
-- informação nova trazida pelo lead;
-- próxima ação;
-- status final.
-
-Não registre documento útil da situação 2 como pendência.
-
-Não inclua conclusão jurídica definitiva.
+Remarcação retorna ao agendamento; cancelamento encerra lembretes; atendimento iniciado segue para consulta; ausência confirmada segue para `/recuperacao-no-show`. Questão nova complexa exige responsável.
 
 ---
 
@@ -906,7 +721,7 @@ Antes de concluir, verifique:
 
 ## Fluxo
 
-- Qualquer resposta pausa o próximo disparo?
+- Qualquer resposta interrompe os próximos lembretes até tratamento?
 - Remarcação encerra o horário anterior?
 - Cancelamento encerra os lembretes?
 - Silêncio não foi tratado como confirmação?
@@ -932,12 +747,12 @@ A saída está completa somente quando:
 - reduz barreiras práticas;
 - reforça o valor da conversa em uma frase;
 - solicita microcompromisso simples;
-- usa somente os momentos de contato existentes na operação;
+- usa momentos informados ou recomendados, sem inventar política;
 - trata documentação conforme situação 1, 2 ou 3;
 - não transforma preparo em barreira padrão;
 - cobre confirmação, dúvida, remarcação, cancelamento e silêncio;
 - não inventa política nem logística;
-- pausa automação diante de resposta;
+- interrompe lembretes diante de resposta;
 - prepara handoff objetivo;
 - encaminha no-show somente após ausência confirmada.
 

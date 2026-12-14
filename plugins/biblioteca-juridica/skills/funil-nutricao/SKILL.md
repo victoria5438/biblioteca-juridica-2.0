@@ -1,10 +1,15 @@
 ---
 name: funil-nutricao
-description: Cria funis jurídicos automatizáveis de nutrição para leads frios captados, mas ainda inativos e fora da pré-qualificação. Produz uma sequência progressiva, específica para o nicho e aplicável em escala, que educa, gera identificação, reduz resistência e busca a primeira mensagem do lead. A automação termina quando qualquer mensagem é recebida; a partir daí, o SDR assume.
+description: Cria sequências de nutrição por tese jurídica para leads captados que ainda não iniciaram conversa. Mensagens prontas educam, geram identificação e buscam primeira resposta. Qualquer mensagem interrompe a sequência e direciona ao atendimento humano.
 argument-hint: [mapeamento de persona, nicho ou direito, origem do lead, canal, tema de entrada, cadência, conteúdos e provas reais disponíveis e responsável pela pré-qualificação]
 ---
 
 # Funil de Nutrição Jurídica para Leads Frios
+
+## Diretriz de entrega 2.0
+
+Aplique a seção 0 dos cores. O formato final 2.0 prevalece sobre instruções de exposição de bastidores. Preserve o raciocínio, a especificidade da tese e a segurança; personalização do escritório é pontual. Não exija caso individual, política inexistente ou automação para produzir o roteiro-base. Leia as referências centrais; se inacessíveis, use `references/core-cognitivo.md` e `references/core-escrita-oralidade.md` locais, equivalentes às centrais.
+
 
 ## Objetivo
 
@@ -42,7 +47,7 @@ A função da sequência é:
 
 A função da sequência **não é pré-qualificar, qualificar, analisar, agendar ou vender**.
 
-Assim que houver qualquer mensagem recebida do lead, a automação deve parar.
+Assim que houver qualquer mensagem recebida do lead, a sequência deve parar.
 
 A partir desse momento, o SDR assume.
 
@@ -92,121 +97,9 @@ Converta-o em decisões concretas de:
 
 ## Natureza do produto
 
-Esta skill produz um **funil automatizável de nutrição anterior à pré-qualificação**.
+Esta skill produz sequência reutilizável de nutrição anterior à pré-qualificação, aplicável manualmente pelo canal autorizado. Não depende de CRM, chatbot, agente ou automação nem entrega configuração técnica. Deve ser específica da tese, verdadeira para o recorte e interrompida diante de qualquer mensagem recebida. Favoreça tronco comum, com variação curta apenas quando diferenças jurídicas tornarem a mesma mensagem inadequada.
 
-O produto principal é uma sequência planejada de contatos que possa ser configurada em:
-
-- automação de WhatsApp;
-- chatbot;
-- CRM;
-- plataforma de e-mail;
-- ferramenta de campanhas;
-- agente de IA;
-- fluxo híbrido de automação e atendimento humano.
-
-A sequência deve ser:
-
-- específica para o nicho;
-- compatível com envio em escala;
-- aplicável a um segmento de leads;
-- independente de interpretação manual da conversa anterior;
-- baseada em condições objetivas;
-- fácil de implementar com tags, eventos e estados simples;
-- interrompida na primeira mensagem recebida.
-
-Pode conter:
-
-- mensagens de WhatsApp;
-- e-mails;
-- textos de acompanhamento de conteúdo;
-- áudios integralmente escritos, quando autorizados;
-- roteiros curtos de vídeo;
-- conteúdos educativos;
-- perguntas de baixa fricção;
-- instruções de automação;
-- critérios de parada;
-- critérios de encerramento;
-- handoff para o SDR.
-
-Não produza como saída principal:
-
-- campanha de anúncios;
-- criativos de tráfego;
-- calendário editorial;
-- biblioteca de posts;
-- formulário de triagem;
-- perguntas de pré-qualificação;
-- questionário de qualificação;
-- roteiro completo de SDR;
-- classificação de lead;
-- análise documental;
-- consulta jurídica;
-- parecer;
-- agendamento;
-- confirmação;
-- recuperação de no-show;
-- proposta;
-- fechamento;
-- contratação;
-- sequência pós-triagem;
-- resgate de lead qualificado;
-- follow-up de decisão;
-- acompanhamento pós-contratação.
-
-O funil aquece e ativa.
-
-O SDR inicia a pré-qualificação.
-
----
-
-## Princípio de automação
-
-A saída deve funcionar sem depender de:
-
-- leitura artesanal da conversa;
-- identificação do ponto exato em que o lead parou;
-- interpretação de intenção;
-- análise de mensagens anteriores;
-- adaptação individual de cada contato;
-- reconstrução do histórico;
-- produção manual de uma versão por lead.
-
-Por padrão, presuma um único cenário de entrada:
-
-> O lead foi captado, permanece frio, ainda não enviou mensagem e ainda não entrou na pré-qualificação.
-
-Não crie automaticamente versões distintas para:
-
-- quem visualizou;
-- quem recebeu uma abordagem anterior sem responder;
-- quem clicou e não enviou;
-- quem veio de criativos diferentes, mas compartilha a mesma dor central;
-- subperfis juridicamente próximos que percorrem o mesmo arco de consciência e chegam à mesma ação final.
-
-Favoreça um **tronco comum** quando os subperfis compartilham:
-
-- problema central;
-- dor ou consequência prática;
-- crença que trava a primeira mensagem;
-- estágio de consciência;
-- objeção anterior à conversa;
-- ação final esperada.
-
-A existência de particularidades jurídicas não obriga, por si só:
-
-- criar funis separados;
-- criar campanhas separadas;
-- exigir segmentação por origem;
-- duplicar toda a sequência.
-
-Quando uma diferença tornar uma frase falsa, incompleta ou confusa para parte do público, resolva com a alternativa menos complexa:
-
-1. redação abrangente no tronco comum;
-2. placeholder contextual;
-3. bifurcação curta dentro do contato relevante;
-4. variação segmentada, somente quando realmente necessária ou solicitada.
-
-Não multiplique jornadas quando uma adaptação pontual preservar a verdade e a clareza.
+Não produza anúncios, criativos, triagem, classificação, coleta documental, consulta, agendamento, confirmação, no-show, proposta, contratação, follow-up de oportunidade ou pós-venda. Nutrição aquece e ativa; o atendimento humano assume a primeira interação.
 
 ---
 
@@ -238,14 +131,14 @@ Não utilize fatos individuais desses eventos para personalizar a sequência, sa
 
 ## Limite do funil
 
-A automação termina quando:
+A nutrição termina quando:
 
 - qualquer mensagem do lead é recebida, inclusive saudação, emoji ou palavra isolada; ou
 - o Contato 7 é enviado sem que nenhuma mensagem tenha sido recebida.
 
 Recusa, informação de que o tema não se aplica e pedido de interrupção também são mensagens recebidas: pausam imediatamente a nutrição e acionam a regra de encerramento correspondente.
 
-A automação não continua tentando nutrir um lead que enviou qualquer mensagem.
+A equipe não continua tentando nutrir um lead que enviou qualquer mensagem.
 
 Uma saudação, emoji, palavra isolada ou resposta curta já altera o estado operacional do contato e deve pausar o fluxo.
 
@@ -255,7 +148,7 @@ Não crie uma árvore extensa para decidir o que fazer com cada tipo de mensagem
 
 A regra operacional é simples:
 
-> Chegou mensagem do lead: pare a automação e entregue ao atendimento humano.
+> Chegou mensagem do lead: pare a sequência e entregue ao atendimento humano.
 
 Pedidos de interrupção, recusa ou informação de que o tema não se aplica devem encerrar o contato conforme a política real do escritório.
 
@@ -416,29 +309,9 @@ Não solicite como entrada:
 
 ## Perguntas ao usuário
 
-Não transforme a preparação em formulário.
+Use mapeamento e pedido. Pergunte apenas se não for possível identificar tese, público, tema ou objetivo com segurança. WhatsApp pode ser recomendado se canal não definido. Não exija origem detalhada, CRM, política, prova institucional ou intervalos prévios. Omitir prova não confirmada é melhor que inventá-la.
 
-Pergunte somente quando a ausência impedir:
-
-- identificar o nicho;
-- identificar o tema de entrada;
-- reconhecer o canal;
-- reconhecer o público;
-- definir a ação esperada;
-- saber quem recebe o handoff;
-- utilizar uma prova específica;
-- respeitar uma política de contato essencial.
-
-Quando o mapeamento e o pedido já forem suficientes, execute diretamente.
-
-A ausência de cadência não deve impedir o trabalho.
-
-Nesse caso, use:
-
-- `Contato 1`, `Contato 2`, e assim por diante;
-- `[INTERVALO DEFINIDO PELO ESCRITÓRIO]`.
-
-A ausência de dados de campanha também não deve ser preenchida com estimativas.
+Sem cadência informada, recomende espaçamento simples e respeitoso (por exemplo, dois a três dias úteis), identificado como recomendação ajustável, não regra ou frequência ideal comprovada. Respeite canal autorizado, consentimento quando exigido, recusa e pedido de interrupção.
 
 ---
 
@@ -482,21 +355,14 @@ Não invente:
 - prazo artificial;
 - política de encerramento;
 - limite diário de contatos;
-- intervalo mínimo ou máximo entre contatos;
-- horário recomendado de envio;
-- dia da semana recomendado;
+- intervalo obrigatório não informado;
+- horário de envio apresentado como regra comprovada;
+- dia da semana apresentado como regra comprovada;
 - janela de reenvio;
 - prazo padrão de reativação;
-- regra de frequência não fornecida pelo usuário.
+- regra de frequência apresentada como fato sem confirmação.
 
-A cadência é um dado operacional, não uma oportunidade para completar lacunas com boas práticas presumidas.
-
-Quando a frequência não tiver sido informada:
-
-- use apenas `[INTERVALO DEFINIDO PELO ESCRITÓRIO]`;
-- não acrescente “uma vez por dia”, “a cada 24 horas”, “em dias úteis” ou regra equivalente;
-- não apresente recomendação de frequência como se fosse requisito da skill;
-- não defina horário, janela, limite diário ou reativação automática.
+A cadência informada prevalece. Na ausência, recomende espaçamento adaptável como na seção Perguntas ao usuário. Não apresente recomendações como regra, frequência ideal comprovada, janela obrigatória ou política do escritório.
 
 Métricas e padrões de desempenho só podem aparecer quando:
 
@@ -620,7 +486,7 @@ Se a resposta for sim, aprofunde:
 
 A especificidade deve estar no conteúdo.
 
-A automatização deve estar na estrutura.
+A sequência deve funcionar sem depender de histórico individual.
 
 ### Tronco comum e bifurcações pontuais
 
@@ -719,7 +585,7 @@ Ter vindo de anúncio, formulário, landing page, conteúdo ou campanha não aut
 Essas formulações só podem aparecer quando:
 
 1. a informação foi realmente fornecida pelo lead;
-2. o dado está disponível de forma objetiva para a automação;
+2. o dado está disponível de forma objetiva para o atendimento;
 3. existe variável ou regra explícita que sustenta a personalização.
 
 Quando isso não ocorrer, use linguagem neutra, como:
@@ -847,27 +713,11 @@ Faça o handoff.
 
 ## Arquitetura-base da sequência
 
-Quando o usuário não definir quantidade, produza uma arquitetura-base de **7 contatos**.
+Preserve sete contatos por padrão, não necessariamente em dias consecutivos. Ajuste a quantidade somente quando solicitado. Na versão de sete contatos, preserve Contato 6 como ativação de baixa fricção e Contato 7 como encerramento respeitoso.
 
-Os contatos não precisam ocorrer em sete dias consecutivos.
+Indique os momentos de forma simples, usando a cadência informada ou recomendada. Nunca continue após qualquer mensagem recebida.
 
-Use:
 
-- `Contato 1` a `Contato 7`;
-- `[INTERVALO DEFINIDO PELO ESCRITÓRIO]` quando a cadência não tiver sido informada.
-
-Use sete contatos por padrão.
-
-Não reduza, amplie ou reorganize a quantidade por iniciativa própria em razão do nicho, subperfil ou conteúdo de entrada.
-
-Altere a quantidade somente quando o usuário pedir expressamente.
-
-Na arquitetura de sete contatos, preserve sempre:
-
-- Contato 6 como ativação de baixa fricção;
-- Contato 7 como encerramento respeitoso desta sequência.
-
-Nunca prolongue a sequência depois de qualquer mensagem recebida.
 
 ### Headlines obrigatórias nos Contatos 1 a 6
 
@@ -1031,12 +881,9 @@ O Contato 5 deve conter:
 4. preservação explícita da autonomia;
 5. CTA simples para iniciar a conversa.
 
-No Mapa Estratégico, informe:
+Na análise interna, identifique três objeções principais, quais já foram trabalhadas nos Contatos 1 a 4 e por que a escolhida é a maior ainda não resolvida. Não exponha essa matriz na entrega.
 
-- **três principais objeções identificadas**;
-- **objeções já trabalhadas nos Contatos 1 a 4**;
-- **objeção escolhida para o Contato 5**;
-- **por que ela foi escolhida**.
+
 
 Não trabalhe objeção de preço, proposta, honorários, contrato ou decisão de contratação.
 
@@ -1075,7 +922,7 @@ Não use:
 
 ### Cadência invisível para o lead
 
-A cadência pertence à arquitetura interna da automação. Ela não deve ser anunciada ao lead.
+A cadência é orientação interna. Ela não deve ser anunciada ao lead.
 
 Mesmo quando os intervalos estiverem definidos, não escreva frases que antecipem, prometam ou revelem contatos futuros, como:
 
@@ -1276,7 +1123,7 @@ Não use várias CTAs no mesmo contato.
 
 Não use a mesma CTA em todos os contatos.
 
-Toda mensagem recebida interrompe a automação.
+Toda mensagem recebida interrompe a sequência.
 
 ---
 
@@ -1360,13 +1207,9 @@ Marque `[VALIDAR JURIDICAMENTE]` quando a mensagem contiver:
 - variação territorial;
 - procedimento cartorário;
 - afirmação que dependa de fatos ainda não conhecidos.
+Marque somente o ponto jurídico específico que exige revisão antes do uso, junto à mensagem ou em nota breve. Não inclua a marcação na fala ao lead.
 
-A marcação pode aparecer:
 
-- no mapa estratégico;
-- na arquitetura;
-- nas notas internas;
-- nos pontos de adaptação.
 
 Não precisa aparecer necessariamente no texto final enviado ao lead, desde que a saída deixe claro que a validação deve ocorrer antes da implementação.
 
@@ -1485,7 +1328,7 @@ Antes de definir o Contato 5:
 2. ordene-as por intensidade e capacidade de bloquear a primeira conversa;
 3. verifique quais já foram enfrentadas nos Contatos 1 a 4;
 4. selecione a maior objeção ainda não resolvida;
-5. registre a justificativa da escolha no Mapa Estratégico.
+5. valide internamente a justificativa, sem expor matriz estratégica.
 
 A objeção escolhida deve ser específica para a persona e para o nicho.
 
@@ -1530,7 +1373,7 @@ Use urgência somente quando houver fundamento jurídico real **e ligação dire
 
 A mera existência de prazo, prescrição, risco ou perda possível dentro do nicho não justifica inserir urgência na sequência.
 
-No mapa estratégico:
+Na análise interna:
 
 - não produza catálogo de urgências possíveis;
 - não liste prazos apenas porque existem no ramo jurídico;
@@ -1634,301 +1477,35 @@ Não diga que um formato tem melhor desempenho sem dado real.
 
 ---
 
-## Lógica mínima de automação
+## Continuidade e repasse
 
-A saída deve utilizar poucos estados.
+Envie o próximo contato apenas enquanto não houver resposta, respeitando espaçamento e sequência. Qualquer mensagem interrompe a nutrição; registre a mensagem literal e encaminhe à pessoa responsável pela pré-qualificação. Recusa, tema não aplicável ou opt-out encerram sem insistência.
 
-### Estado 1 — lead frio e inativo
+Após o Contato 7 sem resposta, encerre esta sequência. Não reinicie indefinidamente. Preserve possibilidade de retorno espontâneo. Não crie classificação, ramos de preço, agendamento, documentos ou consulta.
 
-Condição:
-
-- contato captado;
-- nenhuma mensagem recebida;
-- nenhuma pré-qualificação iniciada;
-- sequência ativa.
-
-Ação:
-
-- enviar o contato correspondente à cadência.
-
-### Estado 2 — silêncio
-
-Condição:
-
-- nenhuma mensagem recebida depois do contato;
-- ainda existem contatos previstos.
-
-Ação:
-
-- aguardar o intervalo;
-- enviar o contato seguinte.
-
-### Estado 3 — mensagem recebida
-
-Condição:
-
-- qualquer mensagem recebida do lead, inclusive saudação, emoji ou palavra isolada.
-
-Ação:
-
-- pausar a automação imediatamente;
-- registrar a mensagem literal;
-- enviar ao SDR ou à fila humana responsável;
-- bloquear os contatos seguintes desta sequência.
-
-Não classifique a mensagem dentro do funil.
-
-Não crie ramos para:
-
-- agendamento;
-- preço;
-- documentos;
-- tipo de caso;
-- urgência;
-- nível de interesse;
-- objeção comercial.
-
-O atendimento humano trata esses assuntos depois do handoff.
-
-Quando a mensagem for recusa, informação de que o tema não se aplica ou pedido de interrupção, registre-a e aplique a regra de encerramento correspondente, sem continuar a nutrição.
-
-### Estado 4 — fim da sequência sem mensagem
-
-Condição:
-
-- Contato 7 enviado;
-- nenhuma mensagem recebida.
-
-Ação:
-
-- encerrar esta sequência;
-- não prolongar, reciclar ou reiniciar automaticamente;
-- preservar a possibilidade de retorno espontâneo do lead.
+Repasse somente nome/identificador, tema, contato enviado, mensagem literal e informação relevante disponível. Não atribua motivo do silêncio, elegibilidade ou intenção de contratar. Aproveite contexto sem repetir explicações.
 
 ---
 
-## Handoff para o SDR
+## Formato da entrega — sequência de nutrição
 
-O handoff ocorre na primeira mensagem recebida.
+### Quando utilizar
 
-Transmita:
+Indique brevemente serviço, público e condição: lead captado que nunca iniciou conversa, fora da pré-qualificação. Não confunda com oportunidade interrompida.
 
-- nome ou identificador;
-- origem;
-- campanha ou tema de entrada;
-- canal;
-- contatos enviados;
-- datas ou momentos dos contatos;
-- contato após o qual a mensagem foi recebida;
-- mensagem literal;
-- conteúdo acessado, quando houver confirmação;
-- consentimentos ou recusas expressos;
-- momento em que a automação foi pausada.
+### Mensagens prontas
 
-Não transmita como fato:
+Apresente os sete contatos na ordem, cada um com título funcional curto, momento informado ou recomendado e mensagem pronta. Preserve o arco estratégico definido nesta skill. Contatos 1 a 6 começam com headlines específicas, verdadeiras e pertinentes à persona; identificação institucional vem depois, quando necessária. Contato 7 encerra respeitosamente. CTA de baixa fricção e linguagem adequada ao estágio do lead. Se houver bifurcação indispensável, inclua apenas a variação correspondente.
 
-- emoção presumida;
-- renda presumida;
-- composição familiar presumida;
-- motivo do silêncio;
-- elegibilidade;
-- conclusão jurídica;
-- grau de interesse inventado;
-- intenção de contratar;
-- preferência de horário;
-- classificação não produzida por regra real.
+Não exponha mapa estratégico, matriz de objeções, arquitetura intermediária, estados técnicos, lógica de automação, tags, gatilhos ou regras de CRM. Não exija conteúdo externo, prova institucional ou link inexistente. Não anuncie contatos futuros nem atribua história ou comportamento não confirmado.
 
-O SDR deve iniciar a pré-qualificação sem repetir desnecessariamente:
+### Quando interromper e próximo passo
 
-- conteúdos já enviados;
-- perguntas que o lead já respondeu;
-- explicações que antecederam a mensagem do lead.
+Sem resposta, seguir a sequência; qualquer resposta, parar e encaminhar à pré-qualificação; recusa ou opt-out, encerrar; último contato sem retorno, encerrar sem reiniciar. Registre tema e mensagem literal. Não qualifique, agende nem venda.
 
----
+### Ajustes indispensáveis
 
-## Formato da entrega
-
-Entregue nesta ordem:
-
-# 1. ESCOPO E PONTO DE PARTIDA
-
-Bloco curto contendo:
-
-- nicho;
-- direito ou problema;
-- público;
-- canal;
-- origem;
-- tema de entrada;
-- estágio de consciência;
-- estado inicial;
-- barreira principal;
-- estado final;
-- responsável pelo contato;
-- SDR responsável pelo handoff;
-- quantidade de contatos;
-- cadência;
-- conteúdos e provas disponíveis;
-- itens fora do escopo.
-
-Use como cenário padrão:
-
-> Lead captado, frio, sem mensagem recebida e ainda fora da pré-qualificação.
-
-Não inclua honorários, proposta, oferta ou condição de contratação. Condições operacionais da primeira conversa só podem aparecer quando fornecidas ou representadas por placeholder explícito.
-
-Não crie cenários individuais de conversa.
-
-Indique se o funil utiliza tronco comum e, quando houver, quais bifurcações pontuais preservam a mesma jornada.
-
-# 2. MAPA ESTRATÉGICO
-
-Apresente:
-
-- crença principal;
-- dúvida inicial;
-- três principais objeções anteriores à conversa;
-- objeções já trabalhadas nos Contatos 1 a 4;
-- objeção escolhida para o Contato 5;
-- justificativa da escolha;
-- impacto prático;
-- impacto emocional coerente com a persona;
-- ganho informativo;
-- urgência jurídica real, se houver;
-- prova;
-- conteúdos indispensáveis;
-- arco cognitivo;
-- arco emocional;
-- progressão das CTAs;
-- critério de interrupção;
-- critério de encerramento.
-
-Generalizações de marketing são permitidas.
-
-Métricas não fornecidas são proibidas.
-
-Se houver urgência, apresente apenas a urgência efetivamente ligada ao tema de entrada e usada no arco. Não entregue uma lista de prazos possíveis do nicho.
-
-# 3. LÓGICA DA AUTOMAÇÃO
-
-Apresente de forma simples:
-
-| Estado | Condição objetiva | Ação |
-|---|---|---|
-| Lead frio | Sem mensagem recebida | Manter sequência |
-| Silêncio | Nenhuma mensagem após contato | Enviar próximo contato conforme cadência |
-| Mensagem recebida | Qualquer mensagem do lead | Parar automação e entregar ao SDR |
-| Fim da sequência | Contato 7 sem mensagem | Encerrar esta sequência |
-
-Não acrescente uma árvore extensa.
-
-# 4. ARQUITETURA DA SEQUÊNCIA
-
-Use tabela:
-
-| Contato | Momento | Função | Mudança esperada | Headline ou eixo de abertura | Conteúdo principal | CTA | Ação se responder |
-|---|---|---|---|---|---|---|---|
-
-Quando não houver cadência, use `[INTERVALO DEFINIDO PELO ESCRITÓRIO]`.
-
-# 5. MENSAGENS PRONTAS
-
-Para cada contato:
-
-## CONTATO [NÚMERO] — [FUNÇÃO INTERNA]
-
-**Quando enviar:** [condição objetiva]
-
-**Mensagem pronta:**
-
-> [mensagem]
-
-*Regra de automação: se houver qualquer mensagem recebida, pausar a sequência e enviar ao SDR.*
-
-Nos Contatos 1 a 6, a primeira linha da mensagem pronta deve ser uma headline em destaque.
-
-Não coloque antes dela:
-
-- saudação;
-- nome do responsável;
-- nome do escritório;
-- apresentação institucional;
-- explicação do fluxo.
-
-A identificação institucional pode aparecer depois da headline, quando necessária.
-
-A headline deve refletir o eixo daquele contato e permanecer verdadeira para um lead ainda não pré-qualificado.
-
-O Contato 7 permanece orientado ao encerramento respeitoso e não precisa seguir a mesma lógica de headline.
-
-Não entregue várias aberturas por histórico de conversa.
-
-Não produza uma versão por comportamento individual.
-
-Não anuncie contatos futuros, não prometa continuidade e não revele a cadência ao lead. Cada mensagem deve funcionar de forma autônoma. Somente o Contato 7 pode mencionar a sequência para encerrá-la naquele momento.
-
-Não atribua ao lead falas, descrições, emoções, dúvidas ou informações que não tenham sido objetivamente fornecidas e disponibilizadas à automação.
-
-Produza um tronco comum por padrão. Use redação abrangente, placeholder ou bifurcação curta quando uma particularidade realmente importar. Não exija funis separados nem segmentação por campanha sem necessidade.
-
-# 6. REGRAS DE INTERRUPÇÃO
-
-Inclua somente:
-
-### Se não houver mensagem
-
-- manter a cadência;
-- enviar o contato seguinte;
-- respeitar o limite da sequência.
-
-### Se houver qualquer mensagem
-
-- pausar imediatamente;
-- registrar a mensagem literal;
-- enviar ao SDR ou à fila humana responsável;
-- não enviar mensagens seguintes.
-
-### Se a mensagem for recusa, tema não aplicável ou pedido de interrupção
-
-- manter a nutrição pausada;
-- aplicar a regra de encerramento correspondente;
-- não insistir.
-
-Não crie respostas para agendamento, preço, documentos ou situações posteriores.
-
-# 7. HANDOFF PARA O SDR
-
-Explique:
-
-- qual evento encerra a nutrição;
-- quem assume;
-- quais dados acompanham;
-- o que não deve ser repetido;
-- o que não pode ser concluído;
-- como garantir que a automação permaneça pausada.
-
-# 8. PONTOS DE ADAPTAÇÃO
-
-Lista curta contendo somente:
-
-- nome institucional;
-- responsável pelo contato;
-- SDR;
-- advogado responsável, quando necessário;
-- OAB do advogado, quando necessária;
-- canal;
-- origem;
-- tema de entrada;
-- link;
-- conteúdo real;
-- prova real;
-- cadência, sem completar lacunas com limite diário, horário, dia da semana ou intervalo presumido;
-- política de contato;
-- prazo jurídico validado;
-- condição real sobre custo ou gratuidade, quando usada;
-- condição operacional validada;
-- bifurcação pontual entre subperfis, quando indispensável;
-- validações técnicas.
+Somente quando necessário, indique em nota curta dados reais a inserir e validação jurídica específica antes de enviar. Não exija definição de políticas nem lista de implantação.
 
 ---
 
@@ -1952,7 +1529,7 @@ Antes de entregar, verifique silenciosamente:
 - o tronco comum permanece verdadeiro para todo o público?
 - uma particularidade poderia ter sido resolvida com redação abrangente, placeholder ou bifurcação curta?
 
-### Automação
+### Utilização e interrupção
 
 - a sequência funciona sem leitura manual da conversa?
 - existe um cenário padrão único?
@@ -1994,7 +1571,7 @@ Antes de entregar, verifique silenciosamente:
 - o Contato 5 identificou pelo menos três objeções?
 - as objeções já trabalhadas nos Contatos 1 a 4 foram consideradas?
 - a objeção do Contato 5 é a maior ainda não resolvida?
-- a escolha da objeção foi justificada no Mapa Estratégico?
+- a escolha da objeção foi fundamentada internamente no Mapeamento?
 - o tamanho de cada mensagem é justificado pela função?
 - mensagens longas continuam claras e úteis?
 
@@ -2014,7 +1591,7 @@ Antes de entregar, verifique silenciosamente:
 - houve métrica inventada?
 - houve melhor horário inventado?
 - houve melhor dia inventado?
-- houve limite diário ou intervalo presumido?
+- intervalos recomendados foram distinguidos de regras reais?
 - houve janela de reenvio ou reativação inventada?
 - houve taxa de resposta inventada?
 - houve conteúdo de maior desempenho inventado?
@@ -2023,7 +1600,7 @@ Antes de entregar, verifique silenciosamente:
 - a prova foi selecionada, e não acumulada?
 - a prova tem relação com o tema de entrada?
 - a urgência está diretamente ligada ao tema de entrada ou à promessa central?
-- o mapa listou urgências que não serão usadas na sequência?
+- há urgências irrelevantes no material final?
 
 ### Funções
 
@@ -2051,7 +1628,7 @@ Antes de entregar, verifique silenciosamente:
 - a estrutura é legível?
 - existe uma ideia principal?
 - a CTA é simples?
-- o conteúdo pode ser automatizado?
+- o conteúdo funciona sem automação?
 - alguma mensagem anunciou ou prometeu contatos futuros?
 - alguma mensagem revelou a cadência ou a quantidade de tentativas?
 - cada contato funciona sem depender de expectativa de continuidade?
@@ -2069,9 +1646,9 @@ O funil está pronto quando:
 2. presume ausência de mensagem recebida;
 3. permanece anterior à pré-qualificação;
 4. é específico para o nicho;
-5. funciona em automação;
+5. funciona em atendimento humano sem automação;
 6. não depende de interpretar histórico individual;
-7. utiliza poucos estados objetivos;
+7. tem início, interrupção e fim claros;
 8. constrói aprofundamento gradual;
 9. admite mensagens mais longas quando justificadas;
 10. evita concentração excessiva de conteúdo;
@@ -2088,7 +1665,7 @@ O funil está pronto quando:
 21. não invade etapas posteriores da jornada;
 22. favorece tronco comum entre subperfis próximos;
 23. usa bifurcações somente onde uma diferença realmente importa;
-24. permite condições operacionais por dado real ou placeholder explícito;
+24. utiliza dados reais, campos pontuais e recomendações adaptáveis;
 25. apresenta regras jurídicas gerais validadas com clareza, sem concluir o caso individual;
 26. utiliza prova de método ligada ao eixo central do funil;
 27. mantém os Contatos 6 e 7 como funções fixas da arquitetura de sete contatos;
@@ -2098,14 +1675,14 @@ O funil está pronto quando:
 31. usa urgência apenas quando diretamente ligada ao tema de entrada ou à promessa central;
 32. não atribui ao lead informações, falas, emoções ou descrições não fornecidas;
 33. não anuncia, promete ou revela contatos futuros ao lead;
-34. não inventa frequência, limite diário, horário, intervalo ou regra de reativação;
+34. distingue recomendações de frequência de políticas reais e não inventa limites técnicos ou reativação;
 35. inicia os Contatos 1 a 6 com headlines específicas e coerentes com a persona;
 36. não coloca apresentação institucional antes das headlines;
 37. preserva linguagem condicional quando o lead ainda não foi pré-qualificado;
 38. estrutura o Contato 2 com identificação emocional e impacto concreto;
 39. distribui dores, desejos, medos e resistências ao longo do arco;
 40. escolhe para o Contato 5 a maior objeção ainda não resolvida;
-41. justifica a objeção escolhida com base no Mapeamento de Persona;
+41. fundamenta internamente a objeção escolhida no Mapeamento de Persona;
 42. preserva o Contato 7 como encerramento respeitoso.
 
 

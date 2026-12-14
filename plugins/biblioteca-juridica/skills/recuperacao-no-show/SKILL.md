@@ -6,6 +6,11 @@ argument-hint: Informe o nicho jurídico, o handoff do agendamento e da confirma
 
 # Recuperação de No-Show
 
+## Diretriz de entrega 2.0
+
+Aplique a seção 0 dos cores. O formato final 2.0 prevalece sobre instruções de exposição de bastidores. Preserve o raciocínio, a especificidade da tese e a segurança; personalização do escritório é pontual. Não exija caso individual, política inexistente ou automação para produzir o roteiro-base. Leia as referências centrais; se inacessíveis, use `references/core-cognitivo.md` e `references/core-escrita-oralidade.md` locais, equivalentes às centrais.
+
+
 ## Função desta skill
 
 Criar um roteiro de retomada para um lead qualificado que possuía atendimento agendado, mas não compareceu.
@@ -40,7 +45,7 @@ Use esta skill somente quando:
 - o lead ainda não informou cancelamento definitivo;
 - não há atendimento em andamento.
 
-A entrada preferencial é o handoff de `/confirmacao-consulta` com o estado:
+A entrada preferencial é o handoff de `/confirmacao-agendamento` com o estado:
 
 > `NO-SHOW — ENCAMINHAR PARA /recuperacao-no-show`
 
@@ -64,7 +69,7 @@ Consulte, nesta ordem:
 
 1. instruções atuais do usuário;
 2. registro real do agendamento;
-3. handoff de `/confirmacao-consulta`;
+3. handoff de `/confirmacao-agendamento`;
 4. histórico completo das mensagens relacionadas ao atendimento;
 5. status real de presença, atraso e acesso;
 6. política real de no-show, remarcação, crédito, pagamento e cancelamento;
@@ -175,60 +180,11 @@ Se o lead demonstrar que não quer mais avançar, pare de reforçar valor e resp
 
 ---
 
-## Cadência e quantidade de contatos
+## Cadência e interrupção
 
-Não invente cadência nem número de tentativas.
+Respeite a prática informada. Sem política, recomende sequência curta: contato inicial após confirmar a ausência, preferencialmente no mesmo dia quando oportuno; retomada em outro momento, por exemplo no próximo dia útil; encerramento respeitoso alguns dias depois se ainda não houver resposta. São sugestões adaptáveis, não política vigente nem frequência comprovadamente ideal.
 
-Use somente:
-
-- política real do escritório;
-- configuração do CRM ou chatbot;
-- instrução do usuário;
-- placeholders operacionais.
-
-Quando não houver definição, use:
-
-- `[MOMENTO DO CONTATO INICIAL]`;
-- `[MOMENTO DA RETOMADA OPCIONAL]`;
-- `[MOMENTO DO ENCERRAMENTO OPCIONAL]`;
-- `[LIMITE DE TENTATIVAS]`;
-- `[PRAZO DE CRÉDITO OU REMARCAÇÃO]`.
-
-Não determine por conta própria:
-
-- contato imediato, diário ou semanal;
-- quantidade fixa de mensagens;
-- prazo de reativação;
-- prazo de cancelamento;
-- validade de pagamento;
-- perda de crédito;
-- bloqueio de agenda.
-
-Não anuncie ao lead que novos contatos serão enviados.
-
-Apenas o contato final, quando existir, pode comunicar que aquele fluxo está sendo encerrado.
-
----
-
-## Regra de interrupção
-
-Qualquer resposta do lead deve pausar os próximos disparos automáticos até que o estado seja atualizado.
-
-Classifique a resposta em:
-
-- `QUER REMARCAR`;
-- `IMPREVISTO INFORMADO`;
-- `PROBLEMA TÉCNICO`;
-- `BARREIRA DE HORÁRIO`;
-- `BARREIRA FINANCEIRA`;
-- `RECEIO OU INSEGURANÇA`;
-- `NÃO QUER MAIS AVANÇAR`;
-- `QUESTÃO JURÍDICA COMPLEXA`;
-- `SEM RESPOSTA`;
-- `REINCIDÊNCIA DE NO-SHOW`;
-- `INTERVENÇÃO HUMANA`.
-
-Não continue a sequência padrão depois de uma resposta.
+Não invente taxa, multa, tolerância, perda de crédito ou bloqueio de agenda. Se houve falha do escritório, priorize correção. Qualquer resposta interrompe os próximos contatos até tratamento; resolva a barreira declarada, respeite recusa e opt-out. Não anuncie contatos futuros nem reinicie indefinidamente.
 
 ---
 
@@ -264,125 +220,21 @@ Não coloque política punitiva antes de saber o que ocorreu, salvo quando a ope
 
 ---
 
-## Saída obrigatória
+## Formato da entrega — recuperação de no-show
 
-A resposta deve conter os blocos abaixo.
+Entregue roteiro humano pronto. Faça a análise de barreiras e valor internamente; não exponha ficha estratégica, exemplo fictício obrigatório ou lógica de automação.
 
-# 1. Leitura estratégica do no-show
+### Quando utilizar
 
-Apresente para a equipe:
+Horário passou, consulta não ocorreu e ausência foi confirmada, sem cancelamento ou remarcação anterior. Verifique falha do escritório ou de acesso. Não presuma a causa.
 
-- atendimento perdido;
-- data, horário e modalidade;
-- status de confirmação anterior;
-- histórico de mensagens;
-- eixo central que justificou a consulta;
-- barreiras conhecidas;
-- barreiras apenas possíveis, claramente marcadas como hipóteses;
-- política aplicável;
-- risco de constrangimento;
-- melhor caminho de retomada.
+### Mensagens prontas
 
-Não escreva este bloco como mensagem ao lead.
+Apresente contato inicial, retomada sem resposta e encerramento conforme política real ou sequência recomendada. Indique quando utilizar cada contato e escreva a mensagem pronta. A primeira é neutra, abre espaço para imprevisto e facilita remarcação. Retome brevemente o valor específico da consulta quando útil. Mensagens posteriores devem ser mais leves, sem repetição, culpa, penalidade ou urgência inventada.
 
----
+### Respostas e remarcação
 
-# 2. Estratégia de recuperação
-
-Defina:
-
-- tom da retomada;
-- eixo central de valor;
-- pergunta principal;
-- opções reais de remarcação;
-- política que precisa ser comunicada;
-- situações que exigem humano;
-- condição de encerramento.
-
-Use uma estratégia simples. Não crie um funil paralelo longo.
-
----
-
-# 3. Mensagem inicial pronta
-
-Crie uma mensagem completa que:
-
-- reconheça a ausência de forma neutra;
-- não atribua culpa;
-- abra espaço para imprevisto;
-- ofereça remarcação quando ela for possível;
-- faça uma pergunta simples;
-- use dados reais ou placeholders operacionais;
-- soe humana.
-
-Use placeholders somente para dados ausentes, como:
-
-- `[NOME]`;
-- `[DATA]`;
-- `[HORÁRIO]`;
-- `[TIPO DE ATENDIMENTO]`;
-- `[MODALIDADE]`;
-- `[POLÍTICA DE REMARCAÇÃO]`;
-- `[VALOR OU CRÉDITO]`;
-- `[HORÁRIOS DISPONÍVEIS]`.
-
----
-
-# 4. Exemplo demonstrativo totalmente preenchido
-
-Crie pelo menos um exemplo sem placeholders, com dados fictícios.
-
-O exemplo deve:
-
-- usar nome fictício;
-- mencionar um atendimento perdido fictício;
-- usar tom respeitoso;
-- retomar brevemente o eixo jurídico do nicho;
-- oferecer um caminho realista de resposta;
-- não prometer resultado;
-- ser identificado internamente como cenário demonstrativo.
-
-Use a indicação:
-
-> Cenário demonstrativo: exemplo fictício criado para mostrar a estrutura da recuperação.
-
----
-
-# 5. Contatos opcionais conforme a operação
-
-Crie somente os contatos previstos pela política informada.
-
-## A. Contato inicial
-
-Objetivo:
-
-- abrir diálogo;
-- identificar barreira;
-- oferecer retomada.
-
-## B. Retomada opcional sem resposta
-
-Use somente quando existir nova tentativa autorizada.
-
-A mensagem deve:
-
-- ser mais curta que a primeira;
-- retomar uma vez o valor do atendimento;
-- oferecer resposta simples;
-- não usar culpa;
-- não inventar urgência.
-
-## C. Encerramento opcional
-
-Use somente quando fizer parte da política real.
-
-A mensagem pode informar que o fluxo está sendo encerrado, mantendo um canal aberto quando isso for verdadeiro.
-
-Exemplo estrutural:
-
-> Como não tivemos retorno, vou encerrar por aqui esta tentativa de remarcação. Se você quiser retomar depois, pode nos chamar por este canal.
-
-Não diga que a pessoa perdeu definitivamente um direito, crédito ou vaga sem fundamento real.
+Selecione bifurcações pertinentes abaixo; escreva respostas prontas às barreiras relevantes e instruções breves para escolher novo horário, registrar e confirmar.
 
 ---
 
@@ -396,7 +248,7 @@ Crie respostas prontas para, no mínimo, estas situações.
 - aplique a política real;
 - encaminhe para a parte operacional de `/agendamento-consulta`;
 - use horários reais;
-- após nova marcação, reative `/confirmacao-consulta`.
+- após nova marcação, reative `/confirmacao-agendamento`.
 
 Não repita toda a devolutiva estratégica, salvo quando o lead demonstrar perda de percepção de valor.
 
@@ -460,7 +312,7 @@ Não realize consulta improvisada.
 
 ## J. O lead traz urgência ou informação jurídica nova
 
-- pause a automação;
+- interrompa os contatos seguintes;
 - encaminhe para atendimento humano;
 - não use a remarcação automática como resposta a risco real;
 - não improvise orientação.
@@ -493,7 +345,7 @@ Quando o lead quiser remarcar:
 6. encerre o status do agendamento anterior;
 7. crie o novo agendamento;
 8. envie confirmação imediata;
-9. encaminhe para `/confirmacao-consulta`.
+9. encaminhe para `/confirmacao-agendamento`.
 
 A remarcação deve usar a parte operacional de `/agendamento-consulta`.
 
@@ -562,7 +414,7 @@ Registrar:
 - profissional;
 - condição de pagamento ou crédito;
 - motivo operacional informado, quando necessário;
-- status `REMARCADO — ENCAMINHAR PARA /confirmacao-consulta`.
+- status `REMARCADO — ENCAMINHAR PARA /confirmacao-agendamento`.
 
 ### 2. Lead quer remarcar, mas depende de ação humana
 
@@ -608,25 +460,11 @@ Status:
 
 ---
 
-## Handoff obrigatório
+## Registro e próximo passo
 
-Ao final, apresente um resumo com:
+Registre identificação, atendimento perdido, resposta, barreira declarada, falha do escritório se houver, nova data/horário ou encerramento e próxima ação. Pagamento/crédito só quando confirmado e pertinente. Use o controle disponível.
 
-- identificação do lead;
-- atendimento perdido;
-- data, horário e modalidade;
-- status anterior de confirmação;
-- contatos de recuperação realizados;
-- resposta do lead;
-- barreira informada;
-- política aplicada;
-- status de pagamento ou crédito;
-- nova data e horário, quando houver;
-- necessidade de humano;
-- próxima ação;
-- estado final.
-
-Não inclua julgamento sobre comportamento ou comprometimento do lead.
+Remarcado → `/confirmacao-agendamento`; questão complexa → responsável; recusa, opt-out ou fim da sequência → encerrar sem insistência.
 
 ---
 
@@ -721,8 +559,8 @@ Antes de concluir, verifique:
 - Qualquer resposta interrompe os próximos disparos?
 - O contato inicial é neutro?
 - A retomada opcional é mais curta?
-- O encerramento só existe quando autorizado?
-- Não há número ou cadência inventados?
+- O encerramento é respeitoso e compatível com a prática informada ou recomendada?
+- Recomendações estão diferenciadas de políticas reais?
 - O lead pode recusar sem pressão?
 
 ### Handoff
@@ -730,7 +568,7 @@ Antes de concluir, verifique:
 - O estado final está claro?
 - A barreira informada foi registrada sem julgamento?
 - A próxima ação está definida?
-- A nova marcação retorna para `/confirmacao-consulta`?
+- A nova marcação retorna para `/confirmacao-agendamento`?
 
 ---
 
@@ -744,7 +582,7 @@ A saída está completa somente quando:
 - abre espaço para uma resposta simples;
 - retoma brevemente um eixo real de valor;
 - aplica somente políticas reais;
-- cria contatos apenas para os momentos autorizados;
+- utiliza momentos informados ou sequência recomendada;
 - cobre as principais barreiras;
 - conduz a remarcação quando houver interesse;
 - respeita recusa e silêncio;

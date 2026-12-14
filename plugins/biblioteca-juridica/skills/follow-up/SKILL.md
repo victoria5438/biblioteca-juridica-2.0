@@ -6,6 +6,11 @@ argument-hint: [etapa atual, ponto de travamento, ação pendente, histórico da
 
 # Follow-up Jurídico — Construtor de Cadências de Recuperação Comercial
 
+## Diretriz de entrega 2.0
+
+Aplique a seção 0 dos cores. O formato final 2.0 prevalece sobre instruções de exposição de bastidores. Preserve o raciocínio, a especificidade da tese e a segurança; personalização do escritório é pontual. Não exija caso individual, política inexistente ou automação para produzir o roteiro-base. Leia as referências centrais; se inacessíveis, use `references/core-cognitivo.md` e `references/core-escrita-oralidade.md` locais, equivalentes às centrais.
+
+
 ## Objetivo
 
 Criar fluxos de follow-up contextualizados para leads que já ingressaram no processo comercial jurídico, mas interromperam o avanço antes da próxima etapa esperada.
@@ -158,8 +163,7 @@ A skill pode criar:
 - vários blocos de contatos;
 - trilhas distintas;
 - fluxo manual;
-- fluxo automatizável;
-- fluxo híbrido.
+- roteiro reutilizável de contatos humanos.
 
 A quantidade de contatos não é fixa.
 
@@ -446,7 +450,7 @@ Para cada hipótese, avalie:
 - o que o obstáculo impede;
 - como ele poderia aparecer;
 - que tipo de mensagem pode removê-lo;
-- se exige automação ou humano;
+- se exige intervenção do responsável;
 - se pode ser tratado sem presumir que se aplica ao lead.
 
 A cadência pode ser organizada como um processo de eliminação de obstáculos.
@@ -614,79 +618,9 @@ Use a profundidade conforme a função.
 
 ## Cadência, duração e frequência
 
-Não invente:
+Respeite duração, quantidade, intervalos e retornos combinados informados. Sem regra, recomende a menor cadência útil e espaçamento simples adequado à etapa, identificado como recomendação adaptável. Exemplos: retomada de pergunta ou horário no próximo dia útil e nova tentativa alguns dias depois, se necessária; proposta conforme data combinada ou retorno respeitoso em alguns dias; formalização conforme ação pendente. Não apresente como política vigente, frequência ideal comprovada ou prazo contratual.
 
-- duração total;
-- número de contatos;
-- intervalo;
-- dia da semana;
-- horário;
-- limite diário;
-- janela de disparo;
-- frequência ideal;
-- prazo de reativação.
-
-Quando o usuário informar:
-
-- duração;
-- número de contatos;
-- intervalo;
-- datas;
-- dias específicos;
-
-respeite.
-
-Quando não informar e isso não impedir a arquitetura, use placeholders:
-
-- `[DURAÇÃO DEFINIDA PELO ESCRITÓRIO]`;
-- `[QUANTIDADE DE CONTATOS]`;
-- `[INTERVALO DEFINIDO PELO ESCRITÓRIO]`;
-- `[DATA DE RETORNO]`;
-- `[PRAZO COMBINADO]`.
-
-Quando a ausência desses dados impedir a construção solicitada, faça uma pergunta objetiva.
-
-Se o usuário pedir recomendação de cadência, diferencie claramente:
-
-- regra do escritório;
-- hipótese estratégica;
-- recomendação.
-
-Não apresente recomendação como fato ou padrão universal.
-
-Quando o usuário não definir a quantidade de contatos, não preencha automaticamente uma sequência longa. Comece pela **Cadência mínima recomendada** e apresente os demais caminhos como **Banco de ângulos de recuperação**.
-
-Quando o usuário definir uma quantidade específica, respeite-a, mas ainda assim diferencie quais contatos são prioritários e quais dependem de gatilho sempre que isso melhorar a operação.
-
----
-
-## Linha do tempo
-
-Quando houver cadência temporal definida, entregue uma linha do tempo.
-
-Exemplo:
-
-| Momento | Obstáculo/função | Tipo | Mensagem | Respostas possíveis | Ação |
-|---|---|---|---|---|---|
-
-Use:
-
-- D+1;
-- D+3;
-- D+7;
-- data real;
-- prazo combinado;
-- intervalo definido;
-
-somente quando fornecidos ou recomendados de forma explicitamente identificada.
-
-Quando não houver tempo definido, use:
-
-- Contato 1;
-- Contato 2;
-- Contato 3;
-
- e placeholders de intervalo.
+Quantidade não é fixa. Não preencha calendário com mensagens vazias. Respeite recusa, opt-out, retorno combinado e limites legais e éticos. Apresente momento e mensagem juntos, sem linha do tempo duplicada. Ângulos condicionais não integram sequência obrigatória. Datas, valores e compromissos devem vir de dados reais.
 
 ---
 
@@ -722,7 +656,7 @@ Prefira poucas trilhas claras.
 
 ## Regra sobre respostas durante a cadência
 
-Qualquer mensagem do lead deve pausar o próximo disparo automático até que a resposta seja classificada. Não mantenha uma sequência ativa enquanto houver mensagem aguardando tratamento.
+Qualquer mensagem deve interromper contatos seguintes até que a resposta seja compreendida. Não mantenha uma sequência ativa enquanto houver mensagem aguardando tratamento.
 
 
 Diferentemente do `/funil-nutricao`, qualquer resposta do lead **não encerra automaticamente** esta skill.
@@ -795,7 +729,7 @@ Exemplo:
 |---|---|---|
 | Executou a ação pendente | Próxima etapa | Encerrar cadência |
 | Informou impedimento real | Manter/ajustar | Registrar pendência |
-| Pediu humano | Atendimento | Pausar automação |
+| Pediu atendimento | Atendimento | Interromper sequência e encaminhar |
 | Não quer continuar | Encerramento | Não insistir |
 | Pediu interrupção | Opt-out | Bloquear novos contatos |
 | Mudança relevante | Revisão humana | Pausar até revisão |
@@ -1055,39 +989,11 @@ sem fundamento real.
 
 ---
 
-## Automação e intervenção humana
+## Continuidade e intervenção humana
 
-Quando o fluxo for automatizável, defina:
+O roteiro deve funcionar sem automação. Ao receber mensagem, pare contatos seguintes até entender a resposta; ação concluída, encerre e encaminhe; barreira persistente, trate o ponto real; retorno combinado, aguarde; recusa ou opt-out, encerre. Questão jurídica complexa, mudança de contexto ou condição não confirmada exige responsável.
 
-- estados;
-- gatilhos;
-- saídas;
-- bloqueios;
-- intervenção humana;
-- eventos que interrompem disparos;
-- migração entre trilhas.
-
-A automação não deve continuar quando:
-
-- existe mensagem do lead aguardando resposta humana;
-- houve pedido de interrupção;
-- houve opt-out;
-- surgiu situação não classificada;
-- surgiu mudança relevante;
-- houve conclusão da ação pendente;
-- a política real exigir análise humana.
-
-Não invente:
-
-- janela de horário;
-- dias proibidos;
-- prazo de resposta;
-- SLA;
-- regra de CRM;
-- política de opt-out;
-- nome de tag.
-
-Use placeholders ou marque `[VALIDAR COM O ESCRITÓRIO]`.
+Não entregue estados técnicos, gatilhos, tags, configuração de CRM ou automação. Não reinicie por padrão. Evite cadências concorrentes para a mesma ação.
 
 ---
 
@@ -1213,211 +1119,25 @@ Quando sugerir áudio:
 
 ---
 
-## Formato da entrega
+## Formato da entrega — cadências de follow-up
 
-Entregue nesta ordem.
+Se o pedido for um caso específico, entregue somente a cadência correspondente. Para pacote reutilizável por tese (padrão da Aceleração), entregue quatro cadências: A. pré-qualificação interrompida; B. qualificado que não agendou; C. proposta sem decisão; D. contrato não assinado. Preserve casos adicionais previstos nesta skill quando expressamente solicitados, sem criar quinta cadência genérica por padrão. Nutrição de quem nunca conversou e no-show pertencem a outras skills.
 
-# 0. CHECAGEM DE NECESSIDADE DA CADÊNCIA
+### Seleção da cadência
 
-Antes de desenhar qualquer contato, responda internamente e mostre de forma breve:
+Abra com quadro curto: ponto em que parou, ação pendente, responsável e destino ao concluir. Verifique se a ação ainda é necessária; não faça follow-up apenas para completar ficha. Histórico e motivo declarado prevalecem; hipóteses e matrizes são processamento interno.
 
-- por que esse lead entrou em follow-up;
-- qual é a única ação pendente;
-- se essa ação ainda é necessária;
-- se o motivo é conhecido, objeção declarada ou hipótese;
-- qual é a menor intervenção capaz de destravar;
-- para qual etapa o lead volta quando responder.
+### Mensagens prontas por cadência
 
-Se a ação não for necessária, encerre a construção e indique a próxima etapa adequada.
+Para cada cadência, apresente quando utilizar e ação a recuperar; sequência mínima recomendada ou definida; momento e mensagem pronta de cada contato; alternativas condicionais realmente úteis separadas da sequência principal, com indicação breve de uso; quando interromper e próximo passo.
 
-# 1. CONTEXTO E PONTO DE TRAVAMENTO
+Recupere exatamente o ponto de travamento com mensagens específicas da tese. Não repita triagem, proposta inteira ou venda quando decisão já ocorreu. Preserve ação única, contexto e valor; não invente motivo, condição comercial, prova, urgência ou vantagem institucional. Sem motivo conhecido, use abordagem neutra. Não reabra assunto resolvido.
 
-Apresente:
+### Regras comuns e registro mínimo
 
-- etapa atual;
-- ponto exato de travamento;
-- ação pendente;
-- próximo passo esperado;
-- histórico relevante;
-- última ação do escritório;
-- última manifestação do lead, quando houver;
-- motivo conhecido, se houver;
-- objeção declarada, se houver;
-- canal;
-- responsável;
-- duração;
-- quantidade de contatos;
-- intervalos;
-- condições já definidas.
+Qualquer resposta interrompe a sequência até tratamento; resposta parcial pode exigir ação pertinente; ação concluída encerra; retorno combinado suspende até a data; recusa, opt-out ou fim encerram sem insistência. Encaminhe questão complexa ao responsável. Registre ação pendente, último contato, resposta e próxima ação no controle existente. Não entregue lógica de CRM, automação, estados, formulário extenso ou lista de políticas a definir.
 
-Diferencie:
-
-- fato;
-- informação ausente;
-- hipótese.
-
-# 2. OBJETIVO DA CADÊNCIA
-
-Declare uma única ação observável.
-
-Exemplos:
-
-> Fazer o lead responder a informação essencial que ainda impede a classificação.
-
-> Fazer o lead escolher um horário para a reunião.
-
-> Obter uma decisão sobre a proposta ou uma data real de retorno.
-
-> Concluir a assinatura do contrato e da procuração.
-
-Não use objetivo abstrato. Não misture duas ações principais na mesma cadência.
-
-# 3. MOTIVO, OBJEÇÃO E HIPÓTESES DE TRAVAMENTO
-
-Separe explicitamente:
-
-- motivo conhecido;
-- objeção declarada;
-- hipótese interna.
-
-Quando o motivo não for conhecido, apresente somente hipóteses estratégicas relevantes.
-
-Use tabela:
-
-| Hipótese | Sinal possível | Como remover/testar | Pode ser dita sem sinal? | Status |
-|---|---|---|---|---|
-
-Em `Status`, use:
-
-- confirmado;
-- declarado;
-- hipótese;
-- não aplicável.
-
-Não trate hipótese como diagnóstico nem transforme hipótese interna em assunto obrigatório da mensagem.
-
-# 4. ESTRATÉGIA DA CADÊNCIA
-
-Explique de forma curta:
-
-- lógica;
-- progressão;
-- nível de insistência;
-- quando bifurca;
-- quando encerra.
-
-Depois separe:
-
-## Cadência mínima recomendada
-
-Liste os contatos prioritários normalmente suficientes para recuperar movimento.
-
-## Banco de ângulos de recuperação
-
-Liste abordagens adicionais com o gatilho de uso. Elas não são sequência obrigatória.
-
-Quando o escritório tiver uma cadência fixa informada, preserve-a, mas identifique os contatos condicionais quando houver.
-
-Não transforme em teoria excessiva.
-
-# 5. LINHA DO TEMPO
-
-Use tabela:
-
-| Momento | Camada | Função/obstáculo | Tipo | Contato | Respostas possíveis | Ação operacional |
-|---|---|---|---|---|---|---|
-
-Use datas e intervalos reais ou placeholders.
-
-# 6. MENSAGENS PRONTAS
-
-Para cada contato da cadência mínima e para cada ângulo realmente útil:
-
-## CONTATO [NÚMERO] — [FUNÇÃO] [MÍNIMA]
-
-ou
-
-## ÂNGULO [CÓDIGO] — [FUNÇÃO] [CONDICIONAL]
-
-**Quando enviar:** [condição]
-
-**Objetivo interno:** [função]
-
-**Mensagem pronta:**
-
-> [mensagem]
-
-**Se responder:** [regra operacional]
-
-Não escreva notas internas dentro da mensagem ao lead.
-
-# 7. BIFURCAÇÕES OU TRILHAS
-
-Somente quando necessárias.
-
-Explique:
-
-- condição de entrada;
-- diferença de mensagem;
-- diferença de ação;
-- migração entre trilhas.
-
-Se não houver necessidade, diga:
-
-> Não há bifurcação necessária nesta cadência.
-
-# 8. REGRAS DE SAÍDA E CONTINUIDADE
-
-Inclua:
-
-- sucesso;
-- resposta parcial;
-- obstáculo declarado;
-- pedido de humano;
-- mudança de contexto;
-- falta de interesse;
-- opt-out;
-- silêncio até o final;
-- encerramento.
-
-# 9. REGRAS DE AUTOMAÇÃO OU OPERAÇÃO
-
-Quando aplicável:
-
-- condição de disparo;
-- bloqueios;
-- intervenção humana;
-- alteração de estado;
-- registro de pendência;
-- pausa;
-- encerramento.
-
-Regras transversais:
-
-- qualquer mensagem do lead pausa os próximos disparos até classificação;
-- uma oportunidade fica em apenas uma cadência por vez;
-- ação concluída encerra a cadência atual antes da próxima etapa;
-- retorno combinado suspende contatos até a data;
-- opt-out bloqueia novos contatos conforme política real;
-- fim da cadência não reinicia automaticamente.
-
-Não invente regras da operação.
-
-# 10. PONTOS A VALIDAR COM O ESCRITÓRIO
-
-Liste somente lacunas reais, como:
-
-- duração;
-- intervalo;
-- dias/horários;
-- responsável;
-- canal;
-- política de encerramento;
-- prazo;
-- condição comercial;
-- regra documental;
-- automação;
-- etapa posterior.
+Use campo pontual ou nota breve apenas para dado exato indispensável. Não exija política inexistente. Preserve condições reais de proposta, honorários, assinatura e pagamento.
 
 ---
 
@@ -1458,8 +1178,8 @@ Antes de entregar, verifique silenciosamente:
 - o tempo organiza, o obstáculo orienta o conteúdo e a necessidade atual define se a cadência existe?
 - existe uma cadência mínima claramente identificada?
 - os ângulos condicionais estão separados e possuem gatilho?
-- a duração foi fornecida ou marcada como placeholder?
-- a frequência foi inventada?
+- a duração foi informada ou recomendada de forma adaptável?
+- a frequência recomendada foi distinguida da política real?
 - cada contato possui função distinta?
 - contatos vazios foram usados para preencher calendário?
 - a profundidade é proporcional?
@@ -1505,7 +1225,7 @@ Antes de entregar, verifique silenciosamente:
 - opt-out foi respeitado?
 - existe intervenção humana quando necessária?
 - o evento de sucesso encerra ou redireciona corretamente?
-- mensagens do lead aguardando humano bloqueiam automação, quando aplicável?
+- mensagens aguardando tratamento interrompem a sequência?
 
 ### Escrita
 
@@ -1539,7 +1259,7 @@ A cadência está pronta quando:
 12. organiza contatos por função estratégica;
 13. não repete cobrança;
 14. respeita duração e frequência fornecidas;
-15. não inventa cadência ausente;
+15. recomenda cadência simples quando ausente, sem apresentá-la como política real;
 16. admite fluxos curtos ou longos;
 17. admite bifurcações quando objetivamente necessárias;
 18. permite que respostas alterem a rota;

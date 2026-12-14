@@ -6,6 +6,11 @@ argument-hint: Informe o nicho jurídico, forneça o Mapeamento de Persona e acr
 
 # Pré-qualificação
 
+## Diretriz de entrega 2.0
+
+Aplique a seção 0 dos cores. O formato final 2.0 prevalece sobre instruções de exposição de bastidores. Preserve o raciocínio, a especificidade da tese e a segurança; personalização do escritório é pontual. Não exija caso individual, política inexistente ou automação para produzir o roteiro-base. Leia as referências centrais; se inacessíveis, use `references/core-cognitivo.md` e `references/core-escrita-oralidade.md` locais, equivalentes às centrais.
+
+
 ## Objetivo
 
 Criar um roteiro humano e reutilizável de pré-qualificação jurídica para uso pela equipe do escritório.
@@ -129,7 +134,7 @@ A skill pode criar:
 - classificação interna;
 - mensagens de agradecimento e direcionamento;
 - modelo de handoff;
-- roteiro final limpo.
+- roteiro único pronto para uso.
 
 A skill não deve:
 
@@ -340,47 +345,17 @@ Não exija que o lead responda cinco perguntas se duas ou três já forem sufici
 
 ---
 
-# Estrutura obrigatória da saída
+# Formato da entrega — roteiro de pré-qualificação
 
-A entrega deve conter cinco blocos:
+Entregue um único roteiro de execução, fluxo principal na frente, sem leitura estratégica extensa ou versões duplicadas. Use internamente a persona e os critérios jurídicos.
 
-1. leitura estratégica;
-2. Fluxo Mínimo Viável comentado;
-3. classificação e direcionamento;
-4. handoff e roteiro final limpo;
-5. Banco Estratégico de perguntas.
+## Quando utilizar
 
----
+Lead iniciou conversa, ainda sem decisão de encaminhamento. A triagem decide próximo passo, não direito individual. Sem procedimento definido, recomende encaminhar para consulta ou avaliação profissional após aderência preliminar, preservando eventual etapa expressamente informada.
 
-# 1. Leitura estratégica
+# 1. Fluxo Mínimo Viável
 
-Apresente uma síntese interna curta com:
-
-- nicho e serviço;
-- natureza da etapa: comercial e de decisão;
-- canal utilizado;
-- situação qualificadora central;
-- critérios principais de aderência por relato;
-- fatos essenciais que realmente precisam ser conhecidos antes do próximo passo;
-- informações úteis para handoff, mas não obrigatórias na triagem;
-- urgências reais;
-- principais causas de revisão ou roteamento;
-- causas claras de não aderência;
-- temas sensíveis;
-- tom recomendado;
-- próxima etapa esperada;
-- informações operacionais ainda não confirmadas;
-- política documental relevante, quando informada.
-
-Inclua uma nota de uso que deixe claro:
-
-> O Fluxo Mínimo Viável é a sequência operacional recomendada. O Banco Estratégico é material de consulta e não deve ser executado automaticamente.
-
-Não reproduza o Mapeamento.
-
----
-
-# 2. Fluxo Mínimo Viável comentado
+Abertura pronta, até cinco perguntas principais em ordem natural e complementos indispensáveis. Indique respostas que mudam o direcionamento e quando pular perguntas já respondidas. O banco complementar vem ao final.
 
 ## 2.1. Saudação e contextualização
 
@@ -466,40 +441,9 @@ As perguntas principais devem:
 
 Organize na ordem mais natural, não necessariamente na ordem jurídica abstrata.
 
-## 2.3. Ficha obrigatória de cada pergunta
+## Apresentação de cada pergunta
 
-Para **cada pergunta principal**, apresente internamente:
-
-### [NOME DO OBJETIVO]
-
-**Objetivo:** o que se pretende descobrir.
-
-**Critério relacionado:** qual critério de aderência, roteamento, prioridade, revisão ou prontidão aquela informação ajuda a avaliar.
-
-**Relevância:** por que essa informação importa para a decisão desta etapa.
-
-**Prioridade:** Essencial / Complementar / Condicional.
-
-**Quando perguntar:** em quais situações a pergunta deve ser feita.
-
-**Pergunta sugerida:** uma formulação simples, natural e adequada ao canal.
-
-**Complemento condicional:** pergunta adicional somente se determinada resposta exigir esclarecimento. Em WhatsApp, enviar em mensagem separada.
-
-**Quando não perguntar:** quando o relato anterior já resolveu o objetivo ou quando a informação não é necessária para a decisão atual.
-
-**Tratamento:** como registrar ou interpretar operacionalmente a resposta sem extrapolar para conclusão jurídica.
-
-Quando aplicável, indique quais respostas:
-
-- favorecem avanço;
-- geram pendência de fato essencial;
-- exigem revisão profissional;
-- geram roteamento;
-- afastam aderência;
-- indicam prioridade ou urgência.
-
-Não force essas categorias quando não fizerem sentido.
+Escreva pergunta pronta e nota breve somente quando necessário: quando perguntar ou pular, resposta que muda a decisão, complemento e encaminhamento. Use quadro compacto se facilitar a consulta. Identifique internamente objetivo, critério, relevância, prioridade e tratamento; não exiba ficha extensa por pergunta. Preserve critérios específicos da tese. Uma pergunta por vez no WhatsApp; aguarde resposta.
 
 ## 2.4. Perguntas condicionais e de esclarecimento
 
@@ -663,122 +607,21 @@ Não altere a classificação de aderência por causa disso.
 
 ---
 
-# 4. Handoff e roteiro final
+# 4. Registro de repasse
 
-## 4.1. Resumo para o próximo profissional
+Modelo curto, compatível com anotação ou agenda:
+- Nome e serviço;
+- fatos relevantes relatados, distinguindo-os dos comprovados;
+- classificação e prioridade real, se houver;
+- ponto essencial pendente, contradição ou dúvida técnica, quando houver;
+- objeção ou informação adicional pertinente já mencionada;
+- próximo passo.
 
-Crie um modelo de repasse com esta estrutura:
+Não pergunte apenas para completar registro. Falta de documento ou prontidão não altera aderência por si só. Não conclua direito. Encaminhe para `/agendamento` quando for a etapa seguinte.
 
-```text
-STATUS DA PRÉ-QUALIFICAÇÃO:
-[Avança / Avança com pendências / Revisão profissional / Roteamento / Não aparenta aderência / Informação insuficiente / Sem prontidão]
+# 5. Banco complementar de perguntas
 
-PRIORIDADE OU URGÊNCIA:
-[Não identificada / Identificada — descrever fato e data]
-
-Nome:
-Nicho ou serviço:
-Motivo principal do contato:
-
-FATOS RELATADOS:
-[resumo objetivo, usando “relata” quando necessário]
-
-CRITÉRIOS INDICADOS PELO RELATO:
-[critério → indicado / não indicado / incerto / revisão]
-
-INFORMAÇÕES ADICIONAIS:
-[registrar somente se surgiram; não obrigatórias]
-
-Provas ou documentos mencionados pelo lead:
-[informação de contexto, não requisito automático]
-
-PONTOS A APROFUNDAR NA PRÓXIMA ETAPA:
-[fatos essenciais incertos, contradições, pontos técnicos]
-
-Contradições ou dúvidas:
-Critério de roteamento, se houver:
-
-Maturidade comercial:
-Prontidão operacional:
-Receios ou objeções:
-
-Próximo passo recomendado:
-Observação importante:
-```
-
-Regras:
-
-- diferencie relato de confirmação;
-- use “indicado pelo relato”, não “direito confirmado”;
-- não registre chance de êxito;
-- não declare culpa, fraude ou resultado;
-- ausência de documento não muda o status por si só;
-- falta de disponibilidade não muda o status;
-- indique `/agendamento` somente quando essa for a próxima skill real;
-- registre fatos, datas e falas relevantes sem exagero interpretativo.
-
-## 4.2. Roteiro final limpo
-
-Ao final, entregue uma versão pronta para utilização.
-
-Inclua apenas:
-
-1. saudação/contextualização;
-2. Fluxo Mínimo Viável com até 5 perguntas;
-3. complementos condicionais indispensáveis, ligados aos respectivos gatilhos;
-4. indicação de aguardar resposta quando o canal for WhatsApp;
-5. mensagens de direcionamento por status.
-
-Não inclua:
-
-- todas as perguntas do Banco Estratégico;
-- explicações teóricas;
-- objetivos internos;
-- classificação MQL ou SQL;
-- tabela estratégica;
-- análise jurídica;
-- código;
-- instruções de automação;
-- conversa fictícia não solicitada.
-
-No WhatsApp:
-
-- uma pergunta por mensagem;
-- indicação de `Aguarde a resposta.` quando útil ao material;
-- não envie todos os ramos ao lead;
-- não apresente mensagens de encerramento antes de saber o status;
-- pule qualquer pergunta que o lead já respondeu.
-
----
-
-# 5. Banco Estratégico de Perguntas
-
-O Banco Estratégico é material de apoio.
-
-Ele pode conter mais perguntas do que o Fluxo Mínimo Viável, mas **não deve ser executado automaticamente em sequência**.
-
-Use-o quando:
-
-- uma informação importante não surgiu;
-- uma resposta foi ambígua;
-- determinado ramo condicional foi aberto;
-- há uma situação excepcional;
-- a equipe profissional pediu um dado específico;
-- a operação exige informação adicional para o próximo passo.
-
-Para cada pergunta do Banco, use a mesma ficha:
-
-- Objetivo;
-- Critério relacionado;
-- Relevância;
-- Prioridade: Complementar ou Condicional;
-- Quando perguntar;
-- Pergunta sugerida;
-- Complemento condicional, se houver;
-- Quando não perguntar;
-- Tratamento.
-
-Não use prioridade “Essencial” no Banco para uma pergunta que deveria estar no Fluxo Mínimo Viável.
+Inclua apenas perguntas específicas da tese para ambiguidade, cenário excepcional, revisão, roteamento ou informação que altere a decisão. Apresente pergunta pronta, gatilho e efeito no direcionamento. Não execute o banco inteiro nem repita o fluxo principal.
 
 ## Perguntas sobre documentos
 
@@ -935,15 +778,11 @@ Antes de concluir, verifique:
 
 ## Entrega
 
-- Há leitura estratégica?
-- Há Fluxo Mínimo Viável comentado?
-- Há stop rules?
-- Há classificação e mensagens de direcionamento?
-- Há handoff?
-- Há roteiro final limpo?
-- Há Banco Estratégico?
-- Cada pergunta relevante tem objetivo, critério, relevância, prioridade, quando perguntar, pergunta sugerida, complemento condicional, quando não perguntar e tratamento?
-- Não há conteúdo duplicado sem função?
+- Fluxo principal pronto sem versão duplicada?
+- Critérios de parada, classificação e mensagens de direcionamento específicos?
+- Registro factual e suficiente?
+- Perguntas complementares com gatilho de uso?
+- Bastidores e repetição retirados sem perder critérios essenciais?
 
 Corrija silenciosamente.
 
@@ -964,11 +803,11 @@ A saída está completa quando:
 - não transforma ausência documental em pendência de aderência por padrão;
 - preserva análise documental como possível próxima etapa quando definida pelo escritório;
 - cria Banco Estratégico separado e não automático;
-- estrutura cada pergunta com objetivo, relevância, uso e tratamento claros;
+- apresenta perguntas prontas, gatilhos e interpretação necessária;
 - reconhece urgência sem criá-la;
 - diferencia avanço, pendência, revisão, roteamento, não aderência, informação insuficiente e sem prontidão;
 - cria handoff baseado em fatos e níveis de certeza;
-- entrega roteiro final limpo;
+- entrega um único roteiro pronto para uso;
 - não realiza consulta;
 - não cria automação;
 - não inclui simulação sem pedido expresso.

@@ -6,6 +6,11 @@ argument-hint: Informe o nicho jurídico, o Mapeamento de Persona, o handoff da 
 
 # Agendamento
 
+## Diretriz de entrega 2.0
+
+Aplique a seção 0 dos cores. O formato final 2.0 prevalece sobre instruções de exposição de bastidores. Preserve o raciocínio, a especificidade da tese e a segurança; personalização do escritório é pontual. Não exija caso individual, política inexistente ou automação para produzir o roteiro-base. Leia as referências centrais; se inacessíveis, use `references/core-cognitivo.md` e `references/core-escrita-oralidade.md` locais, equivalentes às centrais.
+
+
 ## Função desta skill
 
 Transformar um lead que já possui elementos suficientes para avançar em um atendimento efetivamente agendado.
@@ -150,31 +155,9 @@ Não invente:
 
 ---
 
-# Quando as respostas individuais não estiverem disponíveis
+# Quando não houver respostas individuais
 
-A ausência das respostas literais não impede a criação do roteiro.
-
-Nesse caso:
-
-1. utilize apenas os critérios mínimos que, segundo o Mapeamento, sustentam o avanço;
-2. escreva a mensagem principal de forma aplicável ao nicho, sem atribuir falas específicas ao lead;
-3. crie um cenário demonstrativo separado, claramente fictício;
-4. não simule que houve análise de documento ou conversa que não foi fornecida.
-
-Evite:
-
-- “Você disse que...”;
-- “Como você contou...”;
-- “Pelo documento que você enviou...”;
-- “Como conversamos...”.
-
-Quando não houver histórico individual, prefira construções como:
-
-- “Pelos critérios avaliados até aqui...”;
-- “A triagem inicial indicou elementos que justificam uma conversa...”;
-- “Os elementos iniciais apontam que vale aprofundar a situação...”.
-
-Não invente fatos adicionais para tornar a mensagem mais persuasiva.
+Produza roteiro-base reutilizável a partir da tese e do Mapeamento. Use contextualização específica sem inventar fatos, documentos ou conversa. Não exija handoff de caso concreto; use campos para fatos realmente relatados quando necessário. Exemplo fictício separado somente se solicitado.
 
 ---
 
@@ -339,147 +322,23 @@ Quando houver urgência real:
 
 ---
 
-# Estrutura obrigatória da saída
+# Formato da entrega — roteiro de agendamento
 
-A entrega deve conter oito blocos:
+Entregue roteiro humano, sem leitura estratégica, matriz de convite, catálogo de políticas ou exemplo fictício obrigatório. Faça essas escolhas internamente.
 
-1. leitura estratégica do momento do lead;
-2. política documental aplicável;
-3. estrutura da devolutiva e convite;
-4. mensagem principal pronta;
-5. exemplo demonstrativo;
-6. bifurcações essenciais;
-7. fluxo operacional e estados de saída;
-8. handoff.
+## Quando utilizar
 
----
+Lead apto a avançar, ainda sem horário marcado. Não refaça a triagem. Se não houver regra documental expressa, recomende agendar sem exigência prévia de documentos (situação 1). Apresente situações 2 ou 3 somente se pertinentes ao escritório.
 
-# 1. Leitura estratégica do momento do lead
+## Convite pronto
 
-Apresente de forma interna e objetiva:
+Escreva uma devolutiva breve e específica da tese: retome fatos efetivamente relatados quando disponíveis; apresente a possibilidade jurídica sem concluir direito; explique o valor concreto da consulta e convide diretamente com horários reais ou peça o período preferido para consultar a agenda. Não transforme pendências em tarefas prévias. Use campos somente para dados reais ausentes. Não entregue frases intercambiáveis entre serviços.
 
-- condição de entrada;
-- status de qualificação;
-- um ou dois fatos que sustentam o avanço, quando disponíveis;
-- possibilidade que pode ser mencionada, se aplicável;
-- valor real do atendimento;
-- pontos a aprofundar na reunião;
-- urgência real registrada, se houver;
-- receios ou objeções declaradas, se houver;
-- melhor ângulo de convite;
-- política documental do escritório;
-- informações operacionais ainda ausentes.
-
-Não trate “pontos a aprofundar” como tarefas prévias do lead.
-
-Não transforme esse bloco em nova triagem.
+A seguir, escreva respostas prontas às dúvidas e resistências relevantes da tese, selecionando as bifurcações abaixo apenas quando mudarem a condução.
 
 ---
 
-# 2. Política documental aplicável
-
-Declare qual das três situações está sendo usada:
-
-- situação 1 — documento não necessário antes do atendimento;
-- situação 2 — documento útil, mas não obrigatório;
-- situação 3 — documento obrigatório por regra expressa.
-
-Se a política não tiver sido informada, use:
-
-> `[POLÍTICA DOCUMENTAL A DEFINIR COM O ESCRITÓRIO]`
-
-Não presuma situação 2 ou 3.
-
----
-
-# 3. Estrutura da devolutiva e convite
-
-Mostre a lógica aplicada:
-
-> retomada curta  
-> → um ou dois fatos relevantes  
-> → valor da reunião  
-> → horários reais
-
-Quando não houver respostas individuais:
-
-> contextualização genérica  
-> → razão para conversar  
-> → valor da reunião  
-> → horários reais
-
-Não inclua como etapa obrigatória:
-
-- “o que ainda precisa ser confirmado”;
-- “documentos que faltam”;
-- “provas que o lead precisa obter”;
-- nova rodada de qualificação.
-
----
-
-# 4. Mensagem principal pronta
-
-Crie uma mensagem curta, natural e específica para o nicho.
-
-Quando houver relato individual, a mensagem deve:
-
-1. agradecer ou retomar brevemente;
-2. mencionar um ou dois fatos relevantes do relato;
-3. dizer por que faz sentido conversar, sem concluir direito;
-4. explicar em uma ou duas frases o valor da reunião;
-5. oferecer horários reais na mesma mensagem, quando disponíveis.
-
-Exemplo estrutural:
-
-> [NOME], obrigado por responder.  
-> Pelo que você contou, [FATO 1] e [FATO 2]. Esses pontos fazem sentido serem avaliados com mais profundidade.  
->  
-> O próximo passo é uma conversa [MODALIDADE] com [PROFISSIONAL]. [ELE/ELA] vai entender melhor a sua situação, esclarecer suas dúvidas e te orientar sobre os próximos passos.  
->  
-> Tenho estes horários: [HORÁRIOS DISPONÍVEIS]. Qual fica melhor para você?
-
-Se o nicho permitir uma explicação breve e útil sobre o serviço, inclua-a sem transformar a mensagem em aula.
-
-Não use placeholders jurídicos vagos quando o Mapeamento permitir escrever o conteúdo real.
-
-Use placeholders para dados operacionais ausentes:
-
-- `[NOME]`;
-- `[PROFISSIONAL]`;
-- `[MODALIDADE]`;
-- `[DURAÇÃO]`;
-- `[VALOR]`;
-- `[FORMA DE PAGAMENTO]`;
-- `[ENDEREÇO]`;
-- `[LINK]`;
-- `[HORÁRIOS DISPONÍVEIS]`.
-
-Não deixe comandos internos na mensagem final.
-
----
-
-# 5. Exemplo demonstrativo
-
-Crie pelo menos um cenário totalmente fictício para demonstrar a estrutura.
-
-Identifique:
-
-> Cenário demonstrativo: exemplo fictício criado a partir dos critérios de qualificação do nicho.
-
-O exemplo deve:
-
-- usar fatos fictícios coerentes com o Mapeamento;
-- mostrar um lead suficientemente qualificado;
-- evitar prova documental inventada;
-- explicar o valor da conversa;
-- oferecer horários fictícios claramente demonstrativos;
-- terminar com escolha simples.
-
-Não apresente o cenário como caso real.
-
----
-
-# 6. Bifurcações essenciais
+# Respostas às dúvidas relevantes
 
 Crie respostas prontas para, no mínimo, as situações abaixo.
 
@@ -590,7 +449,7 @@ Nunca invente a situação 3.
 
 ---
 
-# 7. Fluxo operacional do agendamento
+# Após a escolha do horário
 
 Quando horários reais já estiverem disponíveis, a mensagem principal deve oferecê-los.
 
@@ -717,32 +576,11 @@ O agendamento pode continuar registrado conforme a política real do escritório
 
 ---
 
-# Handoff obrigatório
+# Registro e próximo passo
 
-Quando houver agendamento, apresente resumo operacional com:
+Depois da escolha, registre o agendamento e envie confirmação imediata do combinado. Em agenda, ficha ou CRM já existente, registre nome, assunto e resumo da triagem, pendência importante, data/horário, modalidade, profissional e acesso quando disponíveis; pagamento ou exigência documental somente se real. Diferencie relato de confirmação.
 
-- identificação do lead;
-- nicho ou assunto;
-- status vindo da pré-qualificação;
-- relato relevante do lead, marcado como não validado quando aplicável;
-- pontos a aprofundar no atendimento;
-- urgência real registrada, se houver;
-- receios ou objeções declaradas, se houver;
-- tipo de atendimento;
-- modalidade;
-- data;
-- horário;
-- profissional;
-- duração;
-- valor e pagamento, quando aplicável;
-- política documental aplicada: situação 1, 2 ou 3;
-- documento mencionado espontaneamente pelo lead, se houver, apenas como informação;
-- observação operacional relevante;
-- status: `AGENDADO — ENCAMINHAR PARA /confirmacao-agendamento`.
-
-Não inclua conclusão jurídica definitiva.
-
-Não transforme documento mencionado espontaneamente em requisito.
+Encaminhe para `/confirmacao-agendamento`. Recusa encerra; ausência de escolha pode exigir `/follow-up`; fato novo relevante vai para revisão profissional. Não exija ferramenta ou formulário adicional.
 
 ---
 
@@ -830,7 +668,7 @@ Antes de concluir, verifique:
 
 ## Documentação
 
-- A política documental foi identificada?
+- Sem regra expressa, foi recomendada a ausência de exigência documental prévia?
 - A ausência de documento foi tratada como não aderência ou “não está pronto” sem regra expressa?
 - A situação 3 foi usada somente quando configurada pelo escritório?
 - O SDR foi impedido de validar documentos?
@@ -845,7 +683,7 @@ Antes de concluir, verifique:
 ## Integridade
 
 - Nenhum fato individual foi inventado?
-- O exemplo está identificado como fictício?
+- A mensagem é utilizável sem cenário fictício e sem fatos inventados?
 - Não há promessa de direito ou resultado?
 - Não há urgência artificial?
 - Não há contradição entre leitura interna e mensagem ao lead?
