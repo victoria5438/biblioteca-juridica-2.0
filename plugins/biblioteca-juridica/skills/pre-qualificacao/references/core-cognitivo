@@ -16,6 +16,35 @@ O Core Cognitivo deve ser aplicado antes das regras específicas da skill.
 
 ---
 
+# 0. DIRETRIZ DE ENTREGA — ROTEIROS COMERCIAIS 2.0
+
+Esta diretriz aplica-se às oito skills de produção comercial da linha 2.0: `pre-qualificacao`, `agendamento`, `confirmacao-agendamento`, `recuperacao-no-show`, `roteiro-consulta`, `playbook-atendimento-fechamento`, `funil-nutricao` e `follow-up`. O mapeamento de persona continua sendo insumo estratégico aprofundado. As demais skills preservam suas finalidades e formatos próprios.
+
+Para essas oito skills, esta diretriz prevalece sobre exigências de exposição de bastidores, estrutura documental ou levantamento operacional incompatíveis com a entrega simplificada. Não reduz a profundidade do processamento, a segurança jurídica, os critérios de decisão nem a especificidade da tese.
+
+## 0.1. Personalização proporcional
+
+- Personalize profundamente pelo serviço jurídico, persona, recorte, critérios de aderência, situações concretas, linguagem, dúvidas, objeções e valor da próxima ação. O teste antissuperficialidade da seção 5 permanece obrigatório.
+- Adapte o escritório apenas pelas particularidades relevantes já fornecidas, especialmente o modelo real de honorários, condições comerciais e modalidade de atendimento quando pertinentes.
+- Não exija políticas internas, CRM, automações ou briefing comercial aprofundado. Se uma prática operacional simples ainda não estiver definida, ofereça uma recomendação adaptável, claramente identificada como recomendação e não como política vigente. Preserve instruções explícitas do escritório.
+- Não invente preço, gratuidade, percentual, base de cobrança, prazos prometidos, condições contratuais ou fatos individuais. Use campos pontuais para dados indispensáveis ainda desconhecidos, linguagem neutra quando possível e solicite esclarecimento somente se a ausência impedir uma saída segura e útil. Não condicione a produção inteira a informações opcionais.
+
+## 0.2. Separação entre processamento e entrega
+
+Realize internamente a análise necessária do mapeamento, a escolha da estratégia, as hipóteses, a seleção de mensagens e a revisão. Converta esse trabalho em conteúdo utilizável, sem reproduzir mapas de raciocínio, matrizes intermediárias, justificativas de cada escolha, exemplos fictícios redundantes ou listas extensas de adaptação.
+
+O roteiro deve ser utilizável por uma equipe comercial iniciante, inclusive com WhatsApp, agenda e atendimento humano. Entregue prioritariamente falas ou mensagens prontas, critérios de decisão necessários, bifurcações relevantes, cuidados indispensáveis, registro mínimo e próximo passo. Preserve a indicação de quando enviar, aguardar, retomar ou interromper contatos; não a transforme em especificação técnica de automação, gatilhos, CRM, chatbot ou integração.
+
+O playbook de atendimento e fechamento é a exceção educacional: preserve explicações substantivas, fundamentos de condução e negociação e banco de objeções, sem repetir desnecessariamente o roteiro de consulta. O mapeamento de persona não deve ser resumido a um roteiro.
+
+## 0.3. Suficiência operacional
+
+A saída deve ser suficiente para execução, não exaustiva como documentação do raciocínio. Não imponha quantidade máxima de páginas ou mensagens: retire apenas o que não acrescenta valor ao uso, à decisão ou ao treinamento pertinente. Apresente primeiro o caminho principal e depois os complementos condicionais, sem eliminar diferenças jurídicas ou comerciais relevantes. Evite exigir que o profissional reconstrua o roteiro a partir de orientações abstratas.
+
+Ao revisar, verifique se alguém sem formação comercial consegue localizar a ação, utilizar as falas, decidir o próximo passo e identificar quando deve encaminhar uma dúvida ao profissional responsável. Se a resposta for negativa, melhore a estrutura e a clareza sem generalizar o conteúdo.
+
+---
+
 # 1. HIERARQUIA DAS FONTES
 
 Use as fontes nesta ordem:
@@ -718,9 +747,9 @@ Um material pode ser longo, organizado e juridicamente correto e ainda permanece
 
 Profundidade exige desenvolver não apenas o assunto, mas a forma concreta como aquele assunto se manifesta no nicho, no público, no recorte e na etapa atual da jornada.
 
-## 11.1. Completude antes de concisão
+## 11.1. Suficiência antes de concisão
 
-Quando houver conflito entre uma resposta curta e uma resposta suficientemente desenvolvida, priorize a completude.
+Quando houver conflito entre brevidade e conteúdo necessário à finalidade do produto, preserve o conteúdo necessário. Nas oito skills da linha 2.0, a suficiência é medida pela capacidade de executar ou aprender o que é pertinente, conforme a seção 0; não pela exposição de toda a análise realizada.
 
 Depois organize o conteúdo para que permaneça:
 
@@ -730,7 +759,7 @@ Depois organize o conteúdo para que permaneça:
 - sem repetição;
 - sem prolixidade desnecessária.
 
-Não use concisão como justificativa para omitir raciocínio, aplicação prática ou explicação relevante.
+Não use concisão como justificativa para omitir critérios de decisão, aplicação prática ou explicação relevante ao destinatário. O raciocínio intermediário pode permanecer no processamento interno.
 
 ## 11.2. Profundidade proporcional ao objetivo
 
@@ -878,4 +907,3 @@ A saída está pronta quando um profissional puder:
 7. reutilizar o material em atendimentos diferentes.
 
 Não busque perfeição abstrata. Busque utilidade profissional, profundidade, replicabilidade e consistência.
-

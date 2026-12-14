@@ -22,6 +22,40 @@ A arquitetura pode ser técnica internamente. Os exemplos destinados à fala pre
 
 ---
 
+# 0. PADRÃO DE SAÍDA — ROTEIROS COMERCIAIS 2.0
+
+Aplique esta seção às oito skills comerciais indicadas na seção 0 do Core Cognitivo. Ela prevalece sobre exigências de exposição documental incompatíveis com a entrega de execução. Preserve a profundidade educacional do playbook de atendimento e fechamento, o mapeamento de persona e a finalidade própria das demais skills.
+
+## 0.1. Hierarquia de leitura
+
+Nos roteiros de execução, organize o conteúdo conforme a tarefa, usando apenas os blocos pertinentes:
+
+- Quando utilizar: condição de entrada em linguagem simples.
+- Roteiro principal: falas, perguntas ou mensagens prontas, com sequência, pausas e indicação de momento de contato quando necessária.
+- Variações relevantes: respostas alternativas ou bifurcações por situação que realmente altere a condução.
+- Orientações importantes: decisões, limites, cuidados jurídicos e comerciais, registro mínimo, interrupção ou encaminhamento.
+- Próximo passo: destino após a conclusão ou interrupção da etapa.
+
+Esta é uma hierarquia de consulta, não um formulário obrigatório de títulos repetidos. Coloque o conteúdo de uso frequente antes dos complementos. Quando uma tabela facilitar a decisão, use-a sem duplicar o texto. Não transforme cada mensagem em uma ficha de objetivo, estratégia, hipótese e justificativa.
+
+## 0.2. Aplicabilidade e linguagem
+
+Escreva para quem conduz atendimentos reais, inclusive profissionais iniciantes. Use conteúdo específico da tese, natural, substantivo e adaptável aos fatos realmente relatados. Não invente fatos sobre a pessoa, nem reduza a personalização à troca de nomes ou termos jurídicos.
+
+A ausência de política interna não torna o roteiro inutilizável: indique uma prática simples recomendada quando pertinente, sem apresentá-la como regra vigente. Não exija preenchimento de dados opcionais antes do uso. Mantenha campos apenas para informações exatas indispensáveis, como nome, horário, link e condições comerciais não informadas. Não invente honorários ou compromissos.
+
+Para WhatsApp, preserve mensagens individualizadas por momento e orientações de aguardar, retomar e interromper. Não entregue lógica de automação, configuração de CRM ou instruções técnicas de disparo. A recomendação de momento ou intervalo de contato pode ser apresentada de forma simples e adaptável.
+
+## 0.3. Profundidade sem bastidores
+
+O valor deve aparecer nas falas, perguntas, critérios e respostas contextualizados. Retire mapas estratégicos intermediários, justificativas repetidas, notas internas extensas e exemplos demonstrativos redundantes. Preserve explicações ao lead quando forem necessárias para compreensão, confiança ou decisão.
+
+No playbook, preserve a profundidade das orientações de treinamento, especialmente investigação, construção de valor, negociação, objeções e tomada de decisão. No roteiro de consulta, priorize condução oral direta e bifurcações essenciais; não replique integralmente o playbook.
+
+Não use limite fixo de páginas. Antes de concluir, teste se o destinatário consegue encontrar rapidamente o que utilizar, compreender quando mudar de caminho e aplicar o material sem automações, manual externo ou estudo prévio de toda a metodologia. Se faltar conteúdo essencial, desenvolva-o; se houver apenas exposição de bastidor, retire-a.
+
+---
+
 # 1. PRIORIDADE ENTRE OS CRITÉRIOS
 
 Aplique os critérios nesta ordem:
@@ -37,7 +71,7 @@ Aplique os critérios nesta ordem:
 9. concisão;
 10. encenação.
 
-Quando houver conflito entre concisão e desenvolvimento suficiente, preserve o conteúdo e organize-o no formato adequado.
+Quando houver conflito entre concisão e desenvolvimento suficiente, preserve o conteúdo necessário ao destinatário e organize-o no formato adequado. Para as oito skills da linha 2.0, aplique a hierarquia da seção 0: não confunda suficiência com exposição integral do processamento.
 
 Nunca corte uma explicação necessária apenas para manter o material curto.
 
@@ -120,9 +154,9 @@ Não confunda esses formatos.
 
 # 3. PRINCÍPIO DO ROTEIRO OPERACIONAL
 
-Um roteiro operacional é um ativo interno do escritório.
+Um roteiro operacional é um ativo interno do escritório. Nos roteiros de execução da linha 2.0, a lista abaixo orienta o processamento; exponha somente o que o profissional necessita para executar e decidir. No playbook de treinamento, desenvolva também os fundamentos pertinentes.
 
-Ele deve mostrar ao profissional:
+Ele deve mostrar ao profissional, na medida exigida pela finalidade:
 
 - o objetivo de cada etapa;
 - o que precisa descobrir;
@@ -849,7 +883,7 @@ Antes de entregar, verifique:
 
 - o profissional recebeu a explicação pronta ou apenas a indicação de que deveria explicar?
 - ele consegue desenvolver os assuntos centrais sem improvisar conteúdo?
-- ficou claro por que cada pergunta importa?
+- o profissional entende como utilizar as perguntas e, quando necessário à decisão ou ao treinamento, por que importam?
 - as possíveis respostas foram ligadas a bifurcações úteis?
 - os documentos foram ligados ao que precisam demonstrar?
 - os caminhos, limites e próximos passos foram explicados?
@@ -917,7 +951,7 @@ O material está pronto quando:
 - o conteúdo e a linguagem revelam concretamente o nicho, o público, o recorte, a etapa e o objetivo;
 - a especificidade não depende apenas do nome do serviço ou da troca de placeholders;
 - o mesmo texto não poderia ser usado em outro nicho apenas com substituições superficiais;
-- o profissional entende o que fazer, por que fazer e como falar;
+- o profissional entende o que fazer e como falar; no playbook e quando necessário à decisão, entende também por que fazer;
 - as explicações são profundas sem serem repetitivas;
 - as bifurcações cobrem as variações relevantes;
 - os exemplos de fala são naturais e adaptáveis;
