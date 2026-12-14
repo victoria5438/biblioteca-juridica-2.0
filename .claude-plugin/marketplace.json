@@ -1,16 +1,16 @@
 {
-  "name": "biblioteca-juridica-marketplace",
-  "version": "10.0.1",
+  "name": "biblioteca-juridica-2-marketplace",
+  "version": "2.0.0",
   "owner": {
     "name": "Victória Lins"
   },
-  "description": "Marketplace público de plugins e skills jurídicas para Claude Cowork.",
+  "description": "Biblioteca Jurídica 2.0 — Roteiros Comerciais. Versão em desenvolvimento, orientada à aplicação prática por tese jurídica.",
   "plugins": [
     {
-      "name": "biblioteca-juridica",
+      "name": "biblioteca-juridica-2",
       "source": "./plugins/biblioteca-juridica",
-      "description": "Skills para mapeamento de persona e comunicação jurídica estratégica.",
-      "version": "10.0.1"
+      "description": "Roteiros comerciais especializados por tese jurídica, com foco em utilização prática.",
+      "version": "2.0.0"
     }
   ]
 }
