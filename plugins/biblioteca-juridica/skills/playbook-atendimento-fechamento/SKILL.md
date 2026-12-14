@@ -1,7 +1,7 @@
 ---
 name: playbook-atendimento-fechamento
 description: Cria playbooks operacionais jurídicos reutilizáveis para consulta, atendimento e fechamento, partindo de lead já triado e qualificado. Use para padronizar a condução interna, treinar a equipe, documentar critérios, bifurcações, explicações, objeções, decisão e contratação.
-argument-hint: [mapeamento de persona, recorte do serviço, informações herdadas da triagem e particularidades do escritório]
+argument-hint: Informe tese e Mapeamento de Persona. Modelo de honorários e particularidades relevantes somente quando disponíveis.
 ---
 
 # Playbook de Atendimento e Fechamento Jurídico
@@ -36,7 +36,7 @@ Antes de produzir a saída:
 1. leia `${CLAUDE_PLUGIN_ROOT}/references/core-cognitivo.md`;
 2. leia `${CLAUDE_PLUGIN_ROOT}/references/core-escrita-oralidade.md`;
 3. utilize o Mapeamento de Persona Jurídica fornecido pelo usuário ou disponível na conversa;
-4. utilize as informações já existentes sobre o escritório, o serviço e a jornada;
+4. utilize as informações já existentes sobre o escritório, serviço e jornada, sem exigir definição operacional aprofundada;
 5. priorize fatos confirmados e particularidades expressas sobre práticas genéricas.
 
 Não execute novamente a skill de mapeamento de persona.
@@ -199,7 +199,7 @@ Utilize tudo o que já estiver disponível.
 
 Quando a saída for um playbook reutilizável e não houver um caso concreto, transforme os dados da triagem em uma **estrutura de passagem de contexto**, não em fatos inventados sobre um cliente.
 
-Pergunte somente quando a ausência impedir a arquitetura ou exigir assumir uma condição comercial, financeira ou operacional que não pode ser presumida.
+Pergunte somente quando a ausência impedir uma saída segura e útil. Se não houver dados de honorários ou condição comercial, use campos pontuais e orientação neutra, sem presumir modelo de cobrança ou compromisso.
 
 Não transforme a coleta de contexto em interrogatório.
 

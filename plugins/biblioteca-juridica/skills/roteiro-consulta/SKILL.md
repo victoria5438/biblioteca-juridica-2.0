@@ -1,7 +1,7 @@
 ---
 name: roteiro-consulta
 description: Cria roteiros falados, fluidos e reutilizáveis para consulta jurídica e fechamento por ligação, videoconferência ou reunião presencial, partindo de lead já triado e qualificado. Use quando o advogado precisar conduzir diagnóstico, explicação, aplicação ao caso, apresentação do serviço, honorários, objeções, decisão e contratação em uma conversa síncrona.
-argument-hint: [mapeamento de persona, recorte do serviço, resumo da triagem, canal e particularidades do escritório]
+argument-hint: Informe tese e Mapeamento de Persona. Modelo de honorários, modalidade, particularidades e resumo de triagem somente quando disponíveis.
 ---
 
 # Roteiro de Consulta Jurídica
@@ -44,8 +44,8 @@ Antes de produzir a saída:
 1. leia `${CLAUDE_PLUGIN_ROOT}/references/core-cognitivo.md`;
 2. leia `${CLAUDE_PLUGIN_ROOT}/references/core-escrita-oralidade.md`.
 3. utilize o Mapeamento de Persona Jurídica fornecido pelo usuário ou disponível na conversa;
-4. utilize o resumo da triagem, os fatos confirmados e os documentos já disponíveis;
-5. utilize as particularidades reais do escritório;
+4. utilize resumo da triagem, fatos confirmados e documentos quando disponíveis; para roteiro-base, indique como receber ou confirmar contexto sem inventar caso;
+5. utilize as particularidades reais do escritório quando informadas;
 6. priorize fatos confirmados e instruções expressas sobre padrões prováveis.
 
 Não execute novamente a skill de mapeamento de persona.
@@ -273,7 +273,7 @@ Quando ela tiver ocorrido, utilize suas conclusões.
 
 Quando ainda não tiver ocorrido, organize o roteiro para explicar o que pode ser concluído na conversa e o que ainda dependerá de documentos.
 
-Pergunte somente quando a ausência impedir a arquitetura ou exigir assumir uma condição comercial, financeira ou operacional que não pode ser presumida.
+Pergunte somente quando a ausência impedir uma saída segura e útil. Sem modelo de honorários, use campo pontual e fala neutra, sem presumir cobrança, gratuidade ou condições.
 
 Não transforme a coleta de contexto em interrogatório.
 

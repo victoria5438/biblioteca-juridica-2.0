@@ -1,7 +1,7 @@
 ---
 name: funil-nutricao
 description: Cria sequências de nutrição por tese jurídica para leads captados que ainda não iniciaram conversa. Mensagens prontas educam, geram identificação e buscam primeira resposta. Qualquer mensagem interrompe a sequência e direciona ao atendimento humano.
-argument-hint: [mapeamento de persona, nicho ou direito, origem do lead, canal, tema de entrada, cadência, conteúdos e provas reais disponíveis e responsável pela pré-qualificação]
+argument-hint: Informe tese e Mapeamento de Persona. Origem, tema de entrada, canal, cadência e provas reais são opcionais quando disponíveis.
 ---
 
 # Funil de Nutrição Jurídica para Leads Frios
@@ -62,7 +62,7 @@ Antes de produzir a saída:
 3. utilize o Mapeamento de Persona Jurídica fornecido pelo usuário ou disponível na conversa;
 4. utilize o nicho, direito ou problema jurídico atual;
 5. utilize a origem real do lead, quando informada;
-6. utilize o tema, promessa ou conteúdo que originou a captação;
+6. utilize o tema, conteúdo ou promessa real que originou a captação quando informado; se ausente, trabalhe o tema jurídico de forma abrangente sem inventar campanha;
 7. utilize somente provas, informações institucionais e procedimentos efetivamente fornecidos;
 8. marque para validação toda afirmação jurídica sensível que não esteja garantida pelo contexto.
 
@@ -105,11 +105,11 @@ Não produza anúncios, criativos, triagem, classificação, coleta documental, 
 
 ## Público de entrada
 
-A skill pode começar quando:
+Para produzir o roteiro-base, use a tese e persona, sem exigir base real de contatos. Para aplicação, a sequência pode começar quando:
 
 - o contato foi captado de forma legítima;
-- o tema de origem é conhecido;
-- o canal de contato está definido;
+- o tema jurídico é identificável;
+- o canal de contato é autorizado no uso real;
 - o lead ainda está frio;
 - não existe mensagem recebida do lead;
 - não houve demonstração suficiente de interesse;
@@ -117,7 +117,7 @@ A skill pode começar quando:
 - não houve análise;
 - não houve agendamento;
 - não houve proposta;
-- a política real do escritório permite a nutrição.
+- o contato é permitido pelas regras aplicáveis e não houve pedido de interrupção; ausência de política interna não impede a produção do roteiro-base.
 
 A skill pode tratar como lead inativo:
 
@@ -384,7 +384,7 @@ Use placeholders para dados exatos:
 - `[LINK DO CONTEÚDO REAL]`;
 - `[PROVA REAL AUTORIZADA]`;
 - `[PRAZO JURÍDICO VALIDADO]`;
-- `[INTERVALO DEFINIDO PELO ESCRITÓRIO]`;
+- intervalo informado ou sugestão adaptável, sem apresentá-la como política;
 - `[POLÍTICA DE ENCERRAMENTO]`;
 - `[CONDIÇÃO REAL SOBRE CUSTO OU GRATUIDADE]`;
 - `[CONDIÇÃO OPERACIONAL VALIDADA]`.

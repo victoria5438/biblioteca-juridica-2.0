@@ -1,7 +1,7 @@
 ---
 name: follow-up
 description: Cria fluxos de follow-up para recuperar movimento em oportunidades que travaram entre a pré-qualificação e o fechamento. Parte do ponto exato de travamento, verifica se a ação pendente ainda é necessária e constrói a menor intervenção útil para devolver o lead à etapa correta, com cadência mínima, ângulos condicionais, bifurcações, saídas e encerramento, sem reiniciar o funil, inventar objeções ou criar pressão artificial.
-argument-hint: [etapa atual, ponto de travamento, ação pendente, histórico da conversa, motivo conhecido ou objeção, próximo passo esperado, duração/quantidade/intervalos quando definidos, canal, mapeamento de persona e regras operacionais]
+argument-hint: Informe tese e Mapeamento de Persona. Para pacote por tese, são produzidas quatro cadências. Para caso individual, informe etapa e ação pendente; demais dados somente se disponíveis.
 ---
 
 # Follow-up Jurídico — Construtor de Cadências de Recuperação Comercial
@@ -76,7 +76,7 @@ Antes de produzir a saída:
 2. leia `${CLAUDE_PLUGIN_ROOT}/references/core-escrita-oralidade.md`;
 3. utilize o Mapeamento de Persona Jurídica fornecido pelo usuário ou disponível na conversa, quando houver;
 4. utilize o histórico real da conversa ou do processo comercial, quando fornecido;
-5. utilize somente condições, políticas, procedimentos, prazos, provas e dados efetivamente informados;
+5. respeite condições, políticas, procedimentos, prazos, provas e dados informados; na ausência de regra operacional, proponha recomendações simples e adaptáveis, não compromissos;
 6. preserve as fronteiras das demais skills da biblioteca.
 
 Não execute novamente o Mapeamento de Persona.
@@ -274,6 +274,8 @@ Use outras skills específicas quando a etapa principal ainda estiver sendo cons
 ---
 
 ## Ponto de partida obrigatório
+
+Na produção do pacote reutilizável por tese, use os quatro cenários operacionais previstos no formato de entrega, sem exigir histórico individual; use campos pontuais para a ação ou fato real a recuperar. As condições abaixo orientam a seleção e adaptação para cada caso real.
 
 Antes de construir a cadência, identifique:
 
@@ -1039,7 +1041,7 @@ Use placeholders quando necessário:
 - `[PRÓXIMO PASSO]`;
 - `[DOCUMENTO]`;
 - `[DURAÇÃO DA CADÊNCIA]`;
-- `[INTERVALO DEFINIDO PELO ESCRITÓRIO]`;
+- intervalo informado ou sugestão adaptável, distinguida de política;
 - `[QUANTIDADE DE CONTATOS]`;
 - `[DATA DE RETORNO]`;
 - `[PRAZO COMBINADO]`;
