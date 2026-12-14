@@ -1,7 +1,7 @@
 ---
 name: agendamento
 description: Cria um roteiro de conversão para transformar um lead previamente qualificado em um atendimento efetivamente agendado, com devolutiva curta, valor claro da próxima conversa e mínimo de fricção. Parte do relato já coletado, respeita a classificação anterior, evita segunda pré-qualificação e trata documentação prévia apenas conforme regra expressa da operação.
-argument-hint: Informe o nicho jurídico, o Mapeamento de Persona, o handoff da pré-qualificação, o tipo de atendimento oferecido, a política documental e as condições reais de agenda. Inclua as respostas individuais da pré-qualificação quando estiverem disponíveis.
+argument-hint: Informe tese e Mapeamento de Persona. Acrescente relato, modalidade, condições ou agenda apenas quando disponíveis.
 ---
 
 # Agendamento
@@ -91,7 +91,7 @@ Se a operação do escritório exigir determinado documento antes do atendimento
 
 # Ponto de partida obrigatório
 
-Use esta skill somente quando:
+Para um roteiro-base, as condições a seguir descrevem quando a equipe deve utilizá-lo; não são exigências de dados de um lead real na produção. Em atendimento concreto, use somente quando:
 
 - o lead já passou pela pré-qualificação ou por processo equivalente;
 - há elementos suficientes para justificar o atendimento;

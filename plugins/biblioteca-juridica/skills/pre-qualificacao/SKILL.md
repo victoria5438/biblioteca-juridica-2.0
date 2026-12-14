@@ -1,7 +1,7 @@
 ---
 name: pre-qualificacao
 description: Cria um roteiro humano de pré-qualificação jurídica para decidir, com o mínimo de interações necessárias, qual deve ser o próximo passo do lead. Usa o Mapeamento de Persona Jurídica para transformar critérios objetivos de aderência, revisão, roteamento, urgência, maturidade e prontidão em um Fluxo Mínimo Viável de até 5 perguntas e em um Banco Estratégico de apoio, sem antecipar a análise jurídica nem transformar prova documental em requisito automático de avanço.
-argument-hint: Informe o nicho jurídico, forneça o Mapeamento de Persona e acrescente dados reais do escritório, do canal e da próxima etapa.
+argument-hint: Informe tese e Mapeamento de Persona. Acrescente particularidades relevantes do escritório quando disponíveis.
 ---
 
 # Pré-qualificação
@@ -103,8 +103,9 @@ Somente prossiga sem ele quando o usuário fornecer, no mínimo:
 - causas de não aderência ou roteamento;
 - situações que exigem revisão profissional;
 - urgências reais;
-- próxima etapa;
 - perfil de linguagem do público.
+
+Se a próxima etapa não estiver definida, recomende encaminhamento para avaliação profissional, sem inventar política.
 
 Não invente esses critérios.
 
@@ -357,7 +358,7 @@ Lead iniciou conversa, ainda sem decisão de encaminhamento. A triagem decide pr
 
 Abertura pronta, até cinco perguntas principais em ordem natural e complementos indispensáveis. Indique respostas que mudam o direcionamento e quando pular perguntas já respondidas. O banco complementar vem ao final.
 
-## 2.1. Saudação e contextualização
+## Abertura e contextualização
 
 Crie uma única abertura recomendada.
 
@@ -414,7 +415,7 @@ Quando não houver prova de autoridade, omita.
 
 Não transforme a saudação em anúncio.
 
-## 2.2. Seleção das até 5 perguntas
+## Seleção das até cinco perguntas
 
 Escolha as perguntas de maior poder de decisão.
 
@@ -445,7 +446,7 @@ Organize na ordem mais natural, não necessariamente na ordem jurídica abstrata
 
 Escreva pergunta pronta e nota breve somente quando necessário: quando perguntar ou pular, resposta que muda a decisão, complemento e encaminhamento. Use quadro compacto se facilitar a consulta. Identifique internamente objetivo, critério, relevância, prioridade e tratamento; não exiba ficha extensa por pergunta. Preserve critérios específicos da tese. Uma pergunta por vez no WhatsApp; aguarde resposta.
 
-## 2.4. Perguntas condicionais e de esclarecimento
+## Perguntas condicionais e de esclarecimento
 
 Inclua somente quando uma resposta alterar:
 
@@ -482,7 +483,7 @@ Se a pessoa não souber:
 - não force resposta;
 - não conclua ausência do requisito.
 
-## 2.5. Quando parar de perguntar
+## Quando parar de perguntar
 
 Inclua uma seção objetiva com stop rules.
 

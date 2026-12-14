@@ -1,7 +1,7 @@
 ---
 name: recuperacao-no-show
 description: Cria um fluxo de recuperação para leads qualificados que tinham atendimento agendado e não compareceram. Retoma o contato sem constrangimento, identifica a barreira, reforça de forma breve o valor do atendimento e conduz a uma remarcação ou encerramento conforme as políticas reais do escritório.
-argument-hint: Informe o nicho jurídico, o handoff do agendamento e da confirmação, data e formato do atendimento perdido, histórico de mensagens, política real de atraso, falta, crédito, pagamento, remarcação e quantidade ou momentos de tentativas permitidas.
+argument-hint: Informe tese e Mapeamento de Persona. Acrescente particularidades de remarcação ou histórico somente se disponíveis.
 ---
 
 # Recuperação de No-Show
@@ -36,7 +36,7 @@ Também não deve presumir o motivo do não comparecimento.
 
 ## Ponto de partida obrigatório
 
-Use esta skill somente quando:
+Para produzir o roteiro-base, as condições seguintes descrevem quando a equipe deve utilizá-lo; não exija dados de uma ausência real. Em atendimento concreto, use somente quando:
 
 - havia atendimento efetivamente agendado;
 - o horário já passou;
@@ -59,7 +59,7 @@ Não use esta skill quando:
 - o lead nunca chegou a agendar;
 - a questão é acompanhamento de decisão após consulta.
 
-Se houver dúvida sobre a ocorrência do no-show, solicite verificação operacional antes de disparar qualquer mensagem.
+Se houver dúvida sobre uma ausência concreta, verifique antes de enviar qualquer mensagem.
 
 ---
 
@@ -238,7 +238,7 @@ Selecione bifurcações pertinentes abaixo; escreva respostas prontas às barrei
 
 ---
 
-# 6. Bifurcações essenciais
+# Respostas às barreiras relevantes
 
 Crie respostas prontas para, no mínimo, estas situações.
 

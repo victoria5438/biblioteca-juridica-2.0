@@ -1,7 +1,7 @@
 ---
 name: confirmacao-agendamento
 description: Cria um fluxo de confirmação para atendimentos já agendados, com foco em comparecimento. Reforça data, horário e acesso, reduz barreiras práticas, obtém microcompromisso de presença e conduz remarcações, cancelamentos ou intervenções conforme as regras reais do escritório. Documentos e preparo só entram quando houver necessidade operacional configurada.
-argument-hint: Informe o nicho jurídico, o handoff de /agendamento, o tipo de atendimento, data, horário, modalidade, profissional, duração, acesso, valor ou pagamento quando houver, política documental e políticas reais de confirmação, remarcação, cancelamento e atraso.
+argument-hint: Informe tese e Mapeamento de Persona. Se houver, acrescente formato de atendimento e particularidades relevantes. Dados do agendamento entram no uso real.
 ---
 
 # Confirmação de Agendamento
@@ -57,8 +57,8 @@ Antes de produzir a saída:
 1. leia `${CLAUDE_PLUGIN_ROOT}/references/core-cognitivo.md`;
 2. leia `${CLAUDE_PLUGIN_ROOT}/references/core-escrita-oralidade.md`;
 3. utilize o handoff produzido por `/agendamento`, quando disponível;
-4. utilize os dados reais registrados na agenda, CRM ou histórico;
-5. utilize somente políticas e condições efetivamente informadas pelo escritório;
+4. utilize os dados reais da agenda ou histórico, quando disponíveis;
+5. respeite políticas e condições efetivamente informadas; sem política, use recomendações adaptáveis conforme a seção Cadência;
 6. preserve as fronteiras de `/agendamento`, `/recuperacao-no-show`, `/roteiro-consulta` e `/follow-up`.
 
 O Mapeamento de Persona, quando disponível, pode orientar linguagem, receios e percepção de valor.
@@ -71,7 +71,7 @@ Não execute novamente `/mapear-persona`.
 
 # Ponto de partida obrigatório
 
-Use esta skill somente quando já existir um agendamento efetivamente registrado.
+Para produzir o roteiro-base, basta o contexto da tese; as condições abaixo se aplicam ao envio real, não à produção do documento. Use as mensagens somente quando já existir agendamento efetivamente registrado.
 
 No mínimo, deve haver:
 
@@ -97,7 +97,7 @@ Sempre que aplicável, use também:
 
 A entrada preferencial é o handoff de `/agendamento`.
 
-Se faltar dado indispensável para confirmar o atendimento, não invente.
+Em caso concreto, se faltar dado indispensável para confirmar o atendimento, não invente. No roteiro-base, use campos pontuais.
 
 Indique pendência operacional ou intervenção humana.
 
@@ -398,7 +398,7 @@ Selecione as bifurcações abaixo que realmente alteram a condução e escreva f
 
 ---
 
-## 6. Bifurcações essenciais
+## Respostas às principais situações
 
 Crie respostas prontas para as situações aplicáveis abaixo.
 
